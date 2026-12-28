@@ -1,0 +1,400 @@
+{
+ "phien_ban": {
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "pillow": "13.0.0"
+ },
+ "so_tep": {
+  "swoyam2609": 30357,
+  "sriramr": 27198,
+  "muhriddin": 12000
+ },
+ "so_anh_tung_bo": {
+  "muhriddin": 11768,
+  "sriramr": 13599,
+  "swoyam2609": 23070
+ },
+ "hop_anh_khac_nhau": 33983,
+ "anh_mang_hai_nhan": [
+  "503d881f7cf8488e6681a51ea340ce70c0db15004ec023ebf6ba9846c0effc7a",
+  "9d5754372d08d38115fcf99fe1ef0ff945e6c02c0db86cc6cb10221fbbe92d6d"
+ ],
+ "anh_khong_doc_duoc": [],
+ "nguong": [
+  5,
+  8
+ ],
+ "so_anh": 33981,
+ "so_cum": 12530,
+ "cum_lon_nhat": 1307,
+ "chia": {
+  "abc": [
+   {
+    "cap": 0,
+    "lan": 0,
+    "phan": 0,
+    "test_ngau_nhien": 6807,
+    "train_moi_ben": 23328,
+    "cum_train_ro": 9880,
+    "cum_train_sach": 9880,
+    "cum_test_ngau_nhien": 3815,
+    "cum_lien_quan": 1678,
+    "cum_qua_to": 27,
+    "cum_nhieu_nhom": 40,
+    "cham_lien_quan": 553,
+    "cham_doi_chung": 2097
+   },
+   {
+    "cap": 1,
+    "lan": 0,
+    "phan": 1,
+    "test_ngau_nhien": 6800,
+    "train_moi_ben": 23549,
+    "cum_train_ro": 10006,
+    "cum_train_sach": 10006,
+    "cum_test_ngau_nhien": 3696,
+    "cum_lien_quan": 1683,
+    "cum_qua_to": 27,
+    "cum_nhieu_nhom": 43,
+    "cham_lien_quan": 554,
+    "cham_doi_chung": 1970
+   },
+   {
+    "cap": 2,
+    "lan": 0,
+    "phan": 2,
+    "test_ngau_nhien": 6795,
+    "train_moi_ben": 23408,
+    "cum_train_ro": 9962,
+    "cum_train_sach": 9962,
+    "cum_test_ngau_nhien": 3734,
+    "cum_lien_quan": 1674,
+    "cum_qua_to": 28,
+    "cum_nhieu_nhom": 42,
+    "cham_lien_quan": 549,
+    "cham_doi_chung": 2018
+   },
+   {
+    "cap": 3,
+    "lan": 0,
+    "phan": 3,
+    "test_ngau_nhien": 6790,
+    "train_moi_ben": 23372,
+    "cum_train_ro": 9985,
+    "cum_train_sach": 9985,
+    "cum_test_ngau_nhien": 3718,
+    "cum_lien_quan": 1678,
+    "cum_qua_to": 28,
+    "cum_nhieu_nhom": 48,
+    "cham_lien_quan": 552,
+    "cham_doi_chung": 1992
+   },
+   {
+    "cap": 4,
+    "lan": 0,
+    "phan": 4,
+    "test_ngau_nhien": 6789,
+    "train_moi_ben": 23642,
+    "cum_train_ro": 9994,
+    "cum_train_sach": 9994,
+    "cum_test_ngau_nhien": 3709,
+    "cum_lien_quan": 1681,
+    "cum_qua_to": 28,
+    "cum_nhieu_nhom": 44,
+    "cham_lien_quan": 551,
+    "cham_doi_chung": 1984
+   },
+   {
+    "cap": 5,
+    "lan": 1,
+    "phan": 0,
+    "test_ngau_nhien": 6807,
+    "train_moi_ben": 23437,
+    "cum_train_ro": 9909,
+    "cum_train_sach": 9909,
+    "cum_test_ngau_nhien": 3799,
+    "cum_lien_quan": 1691,
+    "cum_qua_to": 28,
+    "cum_nhieu_nhom": 44,
+    "cham_lien_quan": 556,
+    "cham_doi_chung": 2064
+   },
+   {
+    "cap": 6,
+    "lan": 1,
+    "phan": 1,
+    "test_ngau_nhien": 6800,
+    "train_moi_ben": 23427,
+    "cum_train_ro": 9921,
+    "cum_train_sach": 9921,
+    "cum_test_ngau_nhien": 3781,
+    "cum_lien_quan": 1688,
+    "cum_qua_to": 25,
+    "cum_nhieu_nhom": 40,
+    "cham_lien_quan": 555,
+    "cham_doi_chung": 2053
+   },
+   {
+    "cap": 7,
+    "lan": 1,
+    "phan": 2,
+    "test_ngau_nhien": 6795,
+    "train_moi_ben": 23499,
+    "cum_train_ro": 9954,
+    "cum_train_sach": 9954,
+    "cum_test_ngau_nhien": 3733,
+    "cum_lien_quan": 1664,
+    "cum_qua_to": 29,
+    "cum_nhieu_nhom": 41,
+    "cham_lien_quan": 547,
+    "cham_doi_chung": 2028
+   },
+   {
+    "cap": 8,
+    "lan": 1,
+    "phan": 3,
+    "test_ngau_nhien": 6790,
+    "train_moi_ben": 23337,
+    "cum_train_ro": 10022,
+    "cum_train_sach": 10022,
+    "cum_test_ngau_nhien": 3693,
+    "cum_lien_quan": 1703,
+    "cum_qua_to": 27,
+    "cum_nhieu_nhom": 40,
+    "cham_lien_quan": 558,
+    "cham_doi_chung": 1950
+   },
+   {
+    "cap": 9,
+    "lan": 1,
+    "phan": 4,
+    "test_ngau_nhien": 6789,
+    "train_moi_ben": 23349,
+    "cum_train_ro": 10015,
+    "cum_train_sach": 10015,
+    "cum_test_ngau_nhien": 3694,
+    "cum_lien_quan": 1690,
+    "cum_qua_to": 27,
+    "cum_nhieu_nhom": 44,
+    "cham_lien_quan": 555,
+    "cham_doi_chung": 1960
+   }
+  ],
+  "A": [
+   {
+    "phan": 0,
+    "anh_chup_test": 163,
+    "anh_chup_train_moi_ben": 930,
+    "anh_chup_sat_gio_trong_khac_anh": 245,
+    "anh_train_moi_ben": 8207
+   },
+   {
+    "phan": 1,
+    "anh_chup_test": 163,
+    "anh_chup_train_moi_ben": 935,
+    "anh_chup_sat_gio_trong_khac_anh": 244,
+    "anh_train_moi_ben": 8252
+   },
+   {
+    "phan": 2,
+    "anh_chup_test": 160,
+    "anh_chup_train_moi_ben": 953,
+    "anh_chup_sat_gio_trong_khac_anh": 232,
+    "anh_train_moi_ben": 8417
+   },
+   {
+    "phan": 3,
+    "anh_chup_test": 160,
+    "anh_chup_train_moi_ben": 918,
+    "anh_chup_sat_gio_trong_khac_anh": 256,
+    "anh_train_moi_ben": 8102
+   },
+   {
+    "phan": 4,
+    "anh_chup_test": 150,
+    "anh_chup_train_moi_ben": 994,
+    "anh_chup_sat_gio_trong_khac_anh": 246,
+    "anh_train_moi_ben": 8796
+   },
+   {
+    "phan": 5,
+    "anh_chup_test": 150,
+    "anh_chup_train_moi_ben": 1022,
+    "anh_chup_sat_gio_trong_khac_anh": 209,
+    "anh_train_moi_ben": 9048
+   },
+   {
+    "phan": 6,
+    "anh_chup_test": 145,
+    "anh_chup_train_moi_ben": 963,
+    "anh_chup_sat_gio_trong_khac_anh": 252,
+    "anh_train_moi_ben": 8522
+   },
+   {
+    "phan": 7,
+    "anh_chup_test": 140,
+    "anh_chup_train_moi_ben": 1004,
+    "anh_chup_sat_gio_trong_khac_anh": 231,
+    "anh_train_moi_ben": 8896
+   },
+   {
+    "phan": 8,
+    "anh_chup_test": 140,
+    "anh_chup_train_moi_ben": 1008,
+    "anh_chup_sat_gio_trong_khac_anh": 230,
+    "anh_train_moi_ben": 8932
+   },
+   {
+    "phan": 9,
+    "anh_chup_test": 140,
+    "anh_chup_train_moi_ben": 986,
+    "anh_chup_sat_gio_trong_khac_anh": 236,
+    "anh_train_moi_ben": 8734
+   }
+  ]
+ },
+ "da_kiem": [
+  "không ảnh nào lặp trong một tập train",
+  "phần 1: hai tập train bằng nhau về số ảnh trong từng nhóm (loại quả, nhãn)",
+  "phần 1: hai tập train bằng nhau về số cụm trong từng nhóm",
+  "phần 1: ảnh train không nằm trong tập test ngẫu nhiên; ảnh đem chấm nằm trong đó",
+  "phần 1: train sạch không có ảnh nào cùng cụm với ảnh đem chấm",
+  "phần 1: ở train rò, đúng các ảnh nhóm liên quan có ảnh cùng cụm, nhóm đối chứng thì không",
+  "phần 1: mỗi cụm chỉ chấm một ảnh",
+  "phần 2: ba tập train bằng nhau về số ảnh trong từng nhóm",
+  "phần 2: ba tập train bằng nhau về số ảnh chụp",
+  "phần 2: train 'ban_sao' có bản khác của mọi ảnh test, nhưng không có chính ảnh đó",
+  "phần 2: train 'khac_anh' không có bản nào của ảnh test",
+  "phần 2: train 'xa_gio' cách mọi ảnh test cùng loại quả trên 60 giây và không cùng cụm",
+  "phần 2: mỗi ảnh chụp của bộ A làm test đúng một lần"
+ ],
+ "cham_theo_nhom": {
+  "Apple/Fresh": {
+   "False": 750,
+   "True": 654
+  },
+  "Apple/Rotten": {
+   "False": 224,
+   "True": 889
+  },
+  "Banana/Fresh": {
+   "False": 1206,
+   "True": 506
+  },
+  "Banana/Rotten": {
+   "False": 679,
+   "True": 775
+  },
+  "BellPepper/Fresh": {
+   "False": 871,
+   "True": 144
+  },
+  "BellPepper/Rotten": {
+   "False": 904,
+   "True": 67
+  },
+  "BitterGourd/Rotten": {
+   "False": 0,
+   "True": 8
+  },
+  "Carrot/Fresh": {
+   "False": 749,
+   "True": 132
+  },
+  "Carrot/Rotten": {
+   "False": 751,
+   "True": 75
+  },
+  "Cucumber/Fresh": {
+   "False": 625,
+   "True": 246
+  },
+  "Cucumber/Rotten": {
+   "False": 766,
+   "True": 117
+  },
+  "Mango/Fresh": {
+   "False": 1197,
+   "True": 3
+  },
+  "Mango/Rotten": {
+   "False": 1027,
+   "True": 46
+  },
+  "Okra/Fresh": {
+   "False": 345,
+   "True": 60
+  },
+  "Okra/Rotten": {
+   "False": 48,
+   "True": 69
+  },
+  "Orange/Fresh": {
+   "False": 1099,
+   "True": 571
+  },
+  "Orange/Rotten": {
+   "False": 647,
+   "True": 581
+  },
+  "Potato/Fresh": {
+   "False": 1374,
+   "True": 45
+  },
+  "Potato/Rotten": {
+   "False": 1407,
+   "True": 168
+  },
+  "Strawberry/Fresh": {
+   "False": 1031,
+   "True": 8
+  },
+  "Strawberry/Rotten": {
+   "False": 1046,
+   "True": 43
+  },
+  "Tomato/Fresh": {
+   "False": 1904,
+   "True": 123
+  },
+  "Tomato/Rotten": {
+   "False": 1466,
+   "True": 200
+  }
+ },
+ "theo_bo": {
+  "sriramr+swoyam2609": 12744,
+  "muhriddin": 10911,
+  "swoyam2609": 9471,
+  "sriramr+swoyam2609+muhriddin": 855
+ },
+ "theo_nhom": {
+  "Apple/Fresh": 2636,
+  "Apple/Rotten": 3250,
+  "Banana/Fresh": 2585,
+  "Banana/Rotten": 3107,
+  "BellPepper/Fresh": 1590,
+  "BellPepper/Rotten": 1448,
+  "BitterGourd/Fresh": 327,
+  "BitterGourd/Rotten": 357,
+  "Carrot/Fresh": 608,
+  "Carrot/Rotten": 506,
+  "Cucumber/Fresh": 1087,
+  "Cucumber/Rotten": 997,
+  "Mango/Fresh": 605,
+  "Mango/Rotten": 593,
+  "Okra/Fresh": 635,
+  "Okra/Rotten": 338,
+  "Orange/Fresh": 2426,
+  "Orange/Rotten": 2331,
+  "Potato/Fresh": 1146,
+  "Potato/Rotten": 1366,
+  "Strawberry/Fresh": 603,
+  "Strawberry/Rotten": 596,
+  "Tomato/Fresh": 2459,
+  "Tomato/Rotten": 2385
+ },
+ "ma_goi": "bd1ea6036a60c50c",
+ "giay": 667
+}

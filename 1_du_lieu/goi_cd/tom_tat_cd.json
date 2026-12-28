@@ -1,0 +1,226 @@
+{
+ "ma_chia": "5758812ea28d52e7",
+ "so_anh": 33981,
+ "so_cum": 8331,
+ "cum_lon_nhat": 1147,
+ "cap": [
+  {
+   "cap": 0,
+   "lan": 0,
+   "phan": 0,
+   "test": 6807,
+   "train_moi_ben": 22635,
+   "cum_train": [
+    6685,
+    6685
+   ],
+   "test_co_lien_quan_chac_chan": 75.22,
+   "cum_test": 3240,
+   "cum_du_dieu_kien": 1950,
+   "cum_qua_to": 44,
+   "cum_chi_co_the": 244,
+   "cum_nhieu_nhom": 27,
+   "mat_vi_cat_bot": 10,
+   "cham_khong": 1019,
+   "cham_X": 624,
+   "cham_T": 620
+  },
+  {
+   "cap": 1,
+   "lan": 0,
+   "phan": 1,
+   "test": 6800,
+   "train_moi_ben": 22493,
+   "cum_train": [
+    6710,
+    6710
+   ],
+   "test_co_lien_quan_chac_chan": 74.81,
+   "cum_test": 3218,
+   "cum_du_dieu_kien": 1921,
+   "cum_qua_to": 42,
+   "cum_chi_co_the": 263,
+   "cum_nhieu_nhom": 32,
+   "mat_vi_cat_bot": 8,
+   "cham_khong": 1002,
+   "cham_T": 615,
+   "cham_X": 615
+  },
+  {
+   "cap": 2,
+   "lan": 0,
+   "phan": 2,
+   "test": 6795,
+   "train_moi_ben": 22466,
+   "cum_train": [
+    6668,
+    6668
+   ],
+   "test_co_lien_quan_chac_chan": 74.82,
+   "cum_test": 3249,
+   "cum_du_dieu_kien": 1946,
+   "cum_qua_to": 43,
+   "cum_chi_co_the": 238,
+   "cum_nhieu_nhom": 28,
+   "mat_vi_cat_bot": 4,
+   "cham_khong": 1037,
+   "cham_T": 625,
+   "cham_X": 623
+  },
+  {
+   "cap": 3,
+   "lan": 0,
+   "phan": 3,
+   "test": 6790,
+   "train_moi_ben": 22649,
+   "cum_train": [
+    6725,
+    6725
+   ],
+   "test_co_lien_quan_chac_chan": 75.48,
+   "cum_test": 3164,
+   "cum_du_dieu_kien": 1907,
+   "cum_qua_to": 43,
+   "cum_chi_co_the": 234,
+   "cum_nhieu_nhom": 33,
+   "mat_vi_cat_bot": 6,
+   "cham_khong": 990,
+   "cham_X": 613,
+   "cham_T": 611
+  },
+  {
+   "cap": 4,
+   "lan": 0,
+   "phan": 4,
+   "test": 6789,
+   "train_moi_ben": 22482,
+   "cum_train": [
+    6695,
+    6695
+   ],
+   "test_co_lien_quan_chac_chan": 75.21,
+   "cum_test": 3232,
+   "cum_du_dieu_kien": 1953,
+   "cum_qua_to": 41,
+   "cum_chi_co_the": 240,
+   "cum_nhieu_nhom": 31,
+   "mat_vi_cat_bot": 6,
+   "cham_khong": 1008,
+   "cham_T": 624,
+   "cham_X": 624
+  },
+  {
+   "cap": 5,
+   "lan": 1,
+   "phan": 0,
+   "test": 6807,
+   "train_moi_ben": 22543,
+   "cum_train": [
+    6691,
+    6691
+   ],
+   "test_co_lien_quan_chac_chan": 75.13,
+   "cum_test": 3256,
+   "cum_du_dieu_kien": 1980,
+   "cum_qua_to": 43,
+   "cum_chi_co_the": 248,
+   "cum_nhieu_nhom": 27,
+   "mat_vi_cat_bot": 4,
+   "cham_khong": 1001,
+   "cham_T": 637,
+   "cham_X": 635
+  },
+  {
+   "cap": 6,
+   "lan": 1,
+   "phan": 1,
+   "test": 6800,
+   "train_moi_ben": 22509,
+   "cum_train": [
+    6654,
+    6654
+   ],
+   "test_co_lien_quan_chac_chan": 75.56,
+   "cum_test": 3296,
+   "cum_du_dieu_kien": 2005,
+   "cum_qua_to": 44,
+   "cum_chi_co_the": 231,
+   "cum_nhieu_nhom": 31,
+   "mat_vi_cat_bot": 6,
+   "cham_khong": 1029,
+   "cham_T": 645,
+   "cham_X": 645
+  },
+  {
+   "cap": 7,
+   "lan": 1,
+   "phan": 2,
+   "test": 6795,
+   "train_moi_ben": 22477,
+   "cum_train": [
+    6719,
+    6719
+   ],
+   "test_co_lien_quan_chac_chan": 75.29,
+   "cum_test": 3234,
+   "cum_du_dieu_kien": 1977,
+   "cum_qua_to": 43,
+   "cum_chi_co_the": 258,
+   "cum_nhieu_nhom": 27,
+   "mat_vi_cat_bot": 6,
+   "cham_khong": 972,
+   "cham_T": 636,
+   "cham_X": 634
+  },
+  {
+   "cap": 8,
+   "lan": 1,
+   "phan": 3,
+   "test": 6790,
+   "train_moi_ben": 22455,
+   "cum_train": [
+    6700,
+    6700
+   ],
+   "test_co_lien_quan_chac_chan": 75.6,
+   "cum_test": 3221,
+   "cum_du_dieu_kien": 1963,
+   "cum_qua_to": 43,
+   "cum_chi_co_the": 232,
+   "cum_nhieu_nhom": 27,
+   "mat_vi_cat_bot": 4,
+   "cham_khong": 999,
+   "cham_X": 631,
+   "cham_T": 629
+  },
+  {
+   "cap": 9,
+   "lan": 1,
+   "phan": 4,
+   "test": 6789,
+   "train_moi_ben": 22536,
+   "cum_train": [
+    6700,
+    6700
+   ],
+   "test_co_lien_quan_chac_chan": 74.77,
+   "cum_test": 3240,
+   "cum_du_dieu_kien": 1939,
+   "cum_qua_to": 39,
+   "cum_chi_co_the": 266,
+   "cum_nhieu_nhom": 31,
+   "mat_vi_cat_bot": 2,
+   "cham_khong": 1004,
+   "cham_T": 626,
+   "cham_X": 626
+  }
+ ],
+ "da_kiem": [
+  "hai tập train bằng nhau về số cụm trong từng nhóm",
+  "hai tập train bằng nhau về số ảnh trong từng nhóm (loại quả, nhãn)",
+  "không ảnh nào lặp; ảnh train không nằm trong test; ảnh đem chấm nằm trong test",
+  "mỗi cụm chỉ chấm một ảnh",
+  "đối chứng: không tập train nào có ảnh cùng cụm",
+  "ảnh liên quan: train bên kia không có ảnh nào cùng cụm, train bên này có ảnh liên quan chắc chắn"
+ ]
+}

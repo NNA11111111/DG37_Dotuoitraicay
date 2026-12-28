@@ -1,0 +1,1140 @@
+{
+ "ghi_chu": "Phân tích thêm sau khi đã thấy kết quả. Điểm % Macro-F1, [ước lượng, cận dưới, cận trên 95%], rút lại cụm và cặp chia.",
+ "cum_ghep_cap": {
+  "tung_cap": [
+   {
+    "anh_test": 6807,
+    "co_o_ca_hai": 2529,
+    "chi_o_train_ro": 1142,
+    "chi_o_train_sach": 997,
+    "khong_o_dau": 2139,
+    "cum_ghep_co_anh_test": 416,
+    "cum_duoc_cham_lien_quan": 553
+   },
+   {
+    "anh_test": 6800,
+    "co_o_ca_hai": 2629,
+    "chi_o_train_ro": 1208,
+    "chi_o_train_sach": 953,
+    "khong_o_dau": 2010,
+    "cum_ghep_co_anh_test": 398,
+    "cum_duoc_cham_lien_quan": 554
+   },
+   {
+    "anh_test": 6795,
+    "co_o_ca_hai": 2514,
+    "chi_o_train_ro": 1216,
+    "chi_o_train_sach": 1011,
+    "khong_o_dau": 2054,
+    "cum_ghep_co_anh_test": 405,
+    "cum_duoc_cham_lien_quan": 549
+   },
+   {
+    "anh_test": 6790,
+    "co_o_ca_hai": 2623,
+    "chi_o_train_ro": 1177,
+    "chi_o_train_sach": 950,
+    "khong_o_dau": 2040,
+    "cum_ghep_co_anh_test": 407,
+    "cum_duoc_cham_lien_quan": 552
+   },
+   {
+    "anh_test": 6789,
+    "co_o_ca_hai": 2741,
+    "chi_o_train_ro": 1079,
+    "chi_o_train_sach": 949,
+    "khong_o_dau": 2020,
+    "cum_ghep_co_anh_test": 400,
+    "cum_duoc_cham_lien_quan": 551
+   },
+   {
+    "anh_test": 6807,
+    "co_o_ca_hai": 2599,
+    "chi_o_train_ro": 1163,
+    "chi_o_train_sach": 944,
+    "khong_o_dau": 2101,
+    "cum_ghep_co_anh_test": 405,
+    "cum_duoc_cham_lien_quan": 556
+   },
+   {
+    "anh_test": 6800,
+    "co_o_ca_hai": 2650,
+    "chi_o_train_ro": 1129,
+    "chi_o_train_sach": 931,
+    "khong_o_dau": 2090,
+    "cum_ghep_co_anh_test": 409,
+    "cum_duoc_cham_lien_quan": 555
+   },
+   {
+    "anh_test": 6795,
+    "co_o_ca_hai": 2597,
+    "chi_o_train_ro": 1169,
+    "chi_o_train_sach": 959,
+    "khong_o_dau": 2070,
+    "cum_ghep_co_anh_test": 403,
+    "cum_duoc_cham_lien_quan": 547
+   },
+   {
+    "anh_test": 6790,
+    "co_o_ca_hai": 2575,
+    "chi_o_train_ro": 1227,
+    "chi_o_train_sach": 1002,
+    "khong_o_dau": 1986,
+    "cum_ghep_co_anh_test": 408,
+    "cum_duoc_cham_lien_quan": 558
+   },
+   {
+    "anh_test": 6789,
+    "co_o_ca_hai": 2549,
+    "chi_o_train_ro": 1257,
+    "chi_o_train_sach": 983,
+    "khong_o_dau": 2000,
+    "cum_ghep_co_anh_test": 412,
+    "cum_duoc_cham_lien_quan": 555
+   }
+  ],
+  "trung_binh": {
+   "anh_test": 6796.2,
+   "co_o_ca_hai": 2600.6,
+   "chi_o_train_ro": 1176.7,
+   "chi_o_train_sach": 967.9,
+   "khong_o_dau": 2051.0,
+   "cum_ghep_co_anh_test": 406.3,
+   "cum_duoc_cham_lien_quan": 553.0
+  },
+  "phan_tram_test_co_lien_quan": {
+   "chia_ngau_nhien": 69.8,
+   "mo_hinh_ro_that_su_co": 55.6
+  },
+  "nhu_trong_bai": {
+   "G": {
+    "TB4": [
+     1.0444,
+     0.6409,
+     1.4333
+    ],
+    "DINOv2 frozen": [
+     0.8794,
+     0.449,
+     1.3072
+    ],
+    "DINOv2 finetune": [
+     0.8367,
+     0.4667,
+     1.2124
+    ],
+    "ResNet18 frozen": [
+     1.4408,
+     0.5909,
+     2.2551
+    ],
+    "ResNet18 finetune": [
+     1.0205,
+     0.4354,
+     1.6594
+    ],
+    "ResNet18 toan_mang": [
+     0.9199,
+     0.4075,
+     1.5528
+    ]
+   },
+   "R": {
+    "TB4": [
+     0.5264,
+     0.2125,
+     0.782
+    ],
+    "DINOv2 frozen": [
+     0.5277,
+     0.174,
+     0.8193
+    ],
+    "DINOv2 finetune": [
+     0.3792,
+     0.1669,
+     0.5507
+    ],
+    "ResNet18 frozen": [
+     0.6768,
+     0.0236,
+     1.2596
+    ],
+    "ResNet18 finetune": [
+     0.5216,
+     0.2999,
+     0.7273
+    ],
+    "ResNet18 toan_mang": [
+     0.3326,
+     0.0757,
+     0.5573
+    ]
+   },
+   "M": {
+    "TB4": [
+     -0.1195,
+     -0.2606,
+     0.0231
+    ],
+    "DINOv2 frozen": [
+     -0.0244,
+     -0.2531,
+     0.2207
+    ],
+    "DINOv2 finetune": [
+     -0.1747,
+     -0.2783,
+     -0.0775
+    ],
+    "ResNet18 frozen": [
+     -0.0865,
+     -0.4858,
+     0.3398
+    ],
+    "ResNet18 finetune": [
+     -0.1923,
+     -0.3422,
+     -0.0357
+    ],
+    "ResNet18 toan_mang": [
+     -0.1612,
+     -0.3019,
+     -0.0135
+    ]
+   },
+   "Delta": {
+    "TB4": [
+     0.6375,
+     0.3958,
+     0.8827
+    ],
+    "DINOv2 frozen": [
+     0.3761,
+     0.0968,
+     0.6768
+    ],
+    "DINOv2 finetune": [
+     0.6321,
+     0.3021,
+     0.9807
+    ],
+    "ResNet18 frozen": [
+     0.8505,
+     0.4266,
+     1.3015
+    ],
+    "ResNet18 finetune": [
+     0.6912,
+     0.0683,
+     1.3819
+    ],
+    "ResNet18 toan_mang": [
+     0.7484,
+     0.2286,
+     1.3947
+    ]
+   },
+   "xoa_khoi_test": {
+    "TB4": [
+     1.608,
+     1.2116,
+     1.9951
+    ],
+    "DINOv2 frozen": [
+     1.586,
+     1.0724,
+     2.0739
+    ],
+    "DINOv2 finetune": [
+     1.1135,
+     0.7881,
+     1.4277
+    ],
+    "ResNet18 frozen": [
+     2.2129,
+     1.339,
+     3.083
+    ],
+    "ResNet18 finetune": [
+     1.5195,
+     1.1572,
+     1.8935
+    ],
+    "ResNet18 toan_mang": [
+     1.0895,
+     0.7056,
+     1.4748
+    ]
+   },
+   "xoa_tru_da_hoc": {
+    "TB4": [
+     0.9705,
+     0.4746,
+     1.4481
+    ],
+    "DINOv2 frozen": [
+     1.2099,
+     0.6126,
+     1.7986
+    ],
+    "DINOv2 finetune": [
+     0.4814,
+     -0.0307,
+     0.9868
+    ],
+    "ResNet18 frozen": [
+     1.3624,
+     0.3654,
+     2.3652
+    ],
+    "ResNet18 finetune": [
+     0.8283,
+     -0.0262,
+     1.669
+    ],
+    "ResNet18 toan_mang": [
+     0.341,
+     -0.4546,
+     1.0625
+    ]
+   }
+  },
+  "sau_khi_sua": {
+   "G": {
+    "TB4": [
+     1.2166,
+     0.8036,
+     1.6135
+    ],
+    "DINOv2 frozen": [
+     1.0281,
+     0.5879,
+     1.4663
+    ],
+    "DINOv2 finetune": [
+     0.9707,
+     0.5908,
+     1.3621
+    ],
+    "ResNet18 frozen": [
+     1.6191,
+     0.7724,
+     2.4275
+    ],
+    "ResNet18 finetune": [
+     1.2486,
+     0.6789,
+     1.8844
+    ],
+    "ResNet18 toan_mang": [
+     1.2275,
+     0.7321,
+     1.8385
+    ]
+   },
+   "R": {
+    "TB4": [
+     0.5752,
+     0.2572,
+     0.8293
+    ],
+    "DINOv2 frozen": [
+     0.5694,
+     0.2123,
+     0.8619
+    ],
+    "DINOv2 finetune": [
+     0.4062,
+     0.1941,
+     0.5722
+    ],
+    "ResNet18 frozen": [
+     0.739,
+     0.0858,
+     1.3172
+    ],
+    "ResNet18 finetune": [
+     0.5863,
+     0.3818,
+     0.775
+    ],
+    "ResNet18 toan_mang": [
+     0.4503,
+     0.2075,
+     0.6379
+    ]
+   },
+   "M": {
+    "TB4": [
+     0.0039,
+     -0.1311,
+     0.1421
+    ],
+    "DINOv2 frozen": [
+     0.0826,
+     -0.1379,
+     0.3233
+    ],
+    "DINOv2 finetune": [
+     -0.0677,
+     -0.1496,
+     0.0172
+    ],
+    "ResNet18 frozen": [
+     0.0296,
+     -0.3769,
+     0.4704
+    ],
+    "ResNet18 finetune": [
+     -0.0288,
+     -0.1618,
+     0.1209
+    ],
+    "ResNet18 toan_mang": [
+     0.0287,
+     -0.0971,
+     0.1727
+    ]
+   },
+   "Delta": {
+    "TB4": [
+     0.6375,
+     0.3958,
+     0.8827
+    ],
+    "DINOv2 frozen": [
+     0.3761,
+     0.0968,
+     0.6768
+    ],
+    "DINOv2 finetune": [
+     0.6321,
+     0.3021,
+     0.9807
+    ],
+    "ResNet18 frozen": [
+     0.8505,
+     0.4266,
+     1.3015
+    ],
+    "ResNet18 finetune": [
+     0.6912,
+     0.0683,
+     1.3819
+    ],
+    "ResNet18 toan_mang": [
+     0.7484,
+     0.2286,
+     1.3947
+    ]
+   },
+   "xoa_khoi_test": {
+    "TB4": [
+     1.7803,
+     1.3851,
+     2.1608
+    ],
+    "DINOv2 frozen": [
+     1.7347,
+     1.2307,
+     2.2163
+    ],
+    "DINOv2 finetune": [
+     1.2475,
+     0.9331,
+     1.5505
+    ],
+    "ResNet18 frozen": [
+     2.3912,
+     1.5207,
+     3.2401
+    ],
+    "ResNet18 finetune": [
+     1.7477,
+     1.4032,
+     2.1141
+    ],
+    "ResNet18 toan_mang": [
+     1.397,
+     1.0245,
+     1.769
+    ]
+   },
+   "xoa_tru_da_hoc": {
+    "TB4": [
+     1.1428,
+     0.6565,
+     1.6122
+    ],
+    "DINOv2 frozen": [
+     1.3586,
+     0.7701,
+     1.9289
+    ],
+    "DINOv2 finetune": [
+     0.6153,
+     0.1194,
+     1.1095
+    ],
+    "ResNet18 frozen": [
+     1.5407,
+     0.5361,
+     2.5302
+    ],
+    "ResNet18 finetune": [
+     1.0565,
+     0.2104,
+     1.906
+    ],
+    "ResNet18 toan_mang": [
+     0.6486,
+     -0.1438,
+     1.3649
+    ]
+   }
+  },
+  "diem_thuong": {
+   "thuong_anh": [
+    97.44,
+    98.97,
+    94.02,
+    98.43,
+    98.57
+   ],
+   "sua_anh": [
+    97.59,
+    99.1,
+    94.2,
+    98.65,
+    98.87
+   ]
+  }
+ },
+ "do_nguoc": {
+  "so_cum_moi_cap": [
+   416,
+   398,
+   405,
+   407,
+   400,
+   405,
+   409,
+   403,
+   408,
+   412
+  ],
+  "chinh_anh_lien_quan": {
+   "TB4": [
+    1.2186,
+    0.8224,
+    1.6433
+   ],
+   "DINOv2 frozen": [
+    0.6027,
+    0.0461,
+    1.2029
+   ],
+   "DINOv2 finetune": [
+    1.3698,
+    0.8158,
+    2.0333
+   ],
+   "ResNet18 frozen": [
+    1.3314,
+    0.6378,
+    2.0987
+   ],
+   "ResNet18 finetune": [
+    1.5706,
+    0.7932,
+    2.4114
+   ],
+   "ResNet18 toan_mang": [
+    1.4406,
+    0.6786,
+    2.3324
+   ]
+  },
+  "do_nguoc_tren_cum_ghep": {
+   "TB4": [
+    1.1457,
+    0.7324,
+    1.6018
+   ],
+   "DINOv2 frozen": [
+    0.9966,
+    0.389,
+    1.6807
+   ],
+   "DINOv2 finetune": [
+    0.9991,
+    0.4176,
+    1.7085
+   ],
+   "ResNet18 frozen": [
+    1.0597,
+    0.0921,
+    1.9828
+   ],
+   "ResNet18 finetune": [
+    1.5272,
+    0.7411,
+    2.4175
+   ],
+   "ResNet18 toan_mang": [
+    1.7795,
+    0.9718,
+    2.7043
+   ]
+  },
+  "trung_binh_hai_chieu": {
+   "TB4": [
+    1.1821,
+    0.8708,
+    1.5251
+   ],
+   "DINOv2 frozen": [
+    0.7997,
+    0.3748,
+    1.2849
+   ],
+   "DINOv2 finetune": [
+    1.1844,
+    0.7772,
+    1.6613
+   ],
+   "ResNet18 frozen": [
+    1.1955,
+    0.652,
+    1.7457
+   ],
+   "ResNet18 finetune": [
+    1.5489,
+    0.9653,
+    2.2012
+   ],
+   "ResNet18 toan_mang": [
+    1.6101,
+    1.0583,
+    2.252
+   ]
+  },
+  "chinh_anh_lien_quan|t_hieu_chinh": {
+   "TB4": [
+    1.2186,
+    0.5002,
+    1.9371
+   ],
+   "ResNet18 toan_mang": [
+    1.4406,
+    0.0268,
+    2.8544
+   ],
+   "tung_cap_TB4": [
+    0.88,
+    1.58,
+    0.27,
+    1.52,
+    1.79,
+    0.84,
+    1.46,
+    1.51,
+    0.99,
+    1.33
+   ],
+   "tung_cap_toan_mang": [
+    1.64,
+    1.63,
+    0.0,
+    3.27,
+    2.02,
+    2.0,
+    1.09,
+    1.29,
+    0.54,
+    0.91
+   ]
+  },
+  "do_nguoc_tren_cum_ghep|t_hieu_chinh": {
+   "TB4": [
+    1.1457,
+    0.6273,
+    1.664
+   ],
+   "ResNet18 toan_mang": [
+    1.7795,
+    0.453,
+    3.106
+   ],
+   "tung_cap_TB4": [
+    1.15,
+    0.76,
+    1.25,
+    1.24,
+    1.2,
+    0.66,
+    1.17,
+    1.84,
+    0.87,
+    1.31
+   ],
+   "tung_cap_toan_mang": [
+    1.72,
+    1.53,
+    1.74,
+    0.75,
+    1.26,
+    2.26,
+    1.72,
+    3.83,
+    1.99,
+    0.99
+   ]
+  },
+  "trung_binh_hai_chieu|t_hieu_chinh": {
+   "TB4": [
+    1.1821,
+    0.6966,
+    1.6677
+   ],
+   "ResNet18 toan_mang": [
+    1.6101,
+    0.7919,
+    2.4282
+   ],
+   "tung_cap_TB4": [
+    1.01,
+    1.17,
+    0.76,
+    1.38,
+    1.5,
+    0.75,
+    1.32,
+    1.68,
+    0.93,
+    1.32
+   ],
+   "tung_cap_toan_mang": [
+    1.68,
+    1.58,
+    0.87,
+    2.01,
+    1.64,
+    2.13,
+    1.41,
+    2.56,
+    1.27,
+    0.95
+   ]
+  }
+ },
+ "cho_de_tang": {
+  "loi_phan_tram": {
+   "lq_ro": [
+    1.82,
+    1.84,
+    0.18,
+    4.74,
+    0.52,
+    0.54
+   ],
+   "lq_sach": [
+    3.02,
+    2.44,
+    1.54,
+    6.04,
+    2.08,
+    1.97
+   ],
+   "dc_ro": [
+    4.34,
+    4.09,
+    2.12,
+    8.09,
+    3.05,
+    2.49
+   ],
+   "dc_sach": [
+    4.51,
+    4.28,
+    2.16,
+    8.56,
+    3.02,
+    2.68
+   ]
+  },
+  "phan_tram_loi_bot_o_anh_lien_quan": {
+   "TB4": [
+    39.7646,
+    30.1494,
+    47.9559
+   ],
+   "DINOv2 frozen": [
+    24.5037,
+    2.5729,
+    42.5399
+   ],
+   "DINOv2 finetune": [
+    88.193,
+    72.2917,
+    97.7084
+   ],
+   "ResNet18 frozen": [
+    21.5351,
+    11.0517,
+    31.9351
+   ],
+   "ResNet18 finetune": [
+    74.8044,
+    49.4287,
+    90.5957
+   ],
+   "ResNet18 toan_mang": [
+    72.4479,
+    48.7664,
+    86.9906
+   ]
+  },
+  "phan_tram_loi_bot_o_doi_chung": {
+   "TB4": [
+    3.747,
+    -1.6809,
+    9.0459
+   ],
+   "DINOv2 frozen": [
+    4.4921,
+    -2.0094,
+    10.5627
+   ],
+   "DINOv2 finetune": [
+    1.7103,
+    -14.7901,
+    15.2449
+   ],
+   "ResNet18 frozen": [
+    5.5183,
+    0.0705,
+    10.6079
+   ],
+   "ResNet18 finetune": [
+    -0.8701,
+    -29.3387,
+    20.7059
+   ],
+   "ResNet18 toan_mang": [
+    7.0713,
+    -18.0827,
+    27.0798
+   ]
+  },
+  "tang_toi_da": {
+   "TB4": [
+    1.3694,
+    1.1192,
+    1.6385
+   ],
+   "DINOv2 frozen": [
+    1.1031,
+    0.7642,
+    1.4874
+   ],
+   "DINOv2 finetune": [
+    0.6929,
+    0.4485,
+    0.9852
+   ],
+   "ResNet18 frozen": [
+    2.7425,
+    2.1885,
+    3.326
+   ],
+   "ResNet18 finetune": [
+    0.939,
+    0.6416,
+    1.2885
+   ],
+   "ResNet18 toan_mang": [
+    0.8865,
+    0.5665,
+    1.2777
+   ]
+  },
+  "phan_tram_da_dat_so_voi_toi_da": {
+   "TB4": [
+    46.5524,
+    31.7701,
+    60.1269
+   ],
+   "DINOv2 frozen": [
+    34.0925,
+    10.1846,
+    56.3449
+   ],
+   "DINOv2 finetune": [
+    91.2346,
+    57.7334,
+    120.014
+   ],
+   "ResNet18 frozen": [
+    31.012,
+    17.0714,
+    44.7821
+   ],
+   "ResNet18 finetune": [
+    73.6078,
+    8.8906,
+    121.9016
+   ],
+   "ResNet18 toan_mang": [
+    84.4244,
+    34.4467,
+    128.8014
+   ]
+  },
+  "so_anh_lien_quan_dung_them_moi_cap": {
+   "so_anh_lien_quan": [
+    547,
+    558
+   ],
+   "DINOv2 frozen": {
+    "trung_binh": 3.3,
+    "thap_nhat": -3,
+    "cao_nhat": 9,
+    "cong_10_cap": 33
+   },
+   "DINOv2 finetune": {
+    "trung_binh": 7.5,
+    "thap_nhat": 2,
+    "cao_nhat": 13,
+    "cong_10_cap": 75
+   },
+   "ResNet18 frozen": {
+    "trung_binh": 7.2,
+    "thap_nhat": 0,
+    "cao_nhat": 11,
+    "cong_10_cap": 72
+   },
+   "ResNet18 finetune": {
+    "trung_binh": 8.6,
+    "thap_nhat": -1,
+    "cao_nhat": 16,
+    "cong_10_cap": 86
+   },
+   "ResNet18 toan_mang": {
+    "trung_binh": 7.9,
+    "thap_nhat": 0,
+    "cao_nhat": 18,
+    "cong_10_cap": 79
+   }
+  }
+ },
+ "tung_cap_chia": {
+  "DINOv2 frozen": {
+   "gia_tri": [
+    0.05,
+    0.53,
+    0.11,
+    0.54,
+    0.93,
+    0.24,
+    0.24,
+    0.68,
+    0.19,
+    0.25
+   ],
+   "so_cap_duong": 10
+  },
+  "DINOv2 finetune": {
+   "gia_tri": [
+    0.57,
+    0.9,
+    -0.03,
+    0.9,
+    0.57,
+    0.89,
+    0.97,
+    0.48,
+    0.06,
+    1.01
+   ],
+   "so_cap_duong": 9
+  },
+  "ResNet18 frozen": {
+   "gia_tri": [
+    1.09,
+    0.82,
+    -0.05,
+    1.21,
+    0.58,
+    0.91,
+    1.6,
+    0.82,
+    0.47,
+    1.06
+   ],
+   "so_cap_duong": 9
+  },
+  "ResNet18 finetune": {
+   "gia_tri": [
+    0.99,
+    0.81,
+    0.19,
+    0.99,
+    1.16,
+    -1.0,
+    0.18,
+    2.7,
+    0.99,
+    -0.1
+   ],
+   "so_cap_duong": 8
+  },
+  "ResNet18 toan_mang": {
+   "gia_tri": [
+    1.1,
+    0.27,
+    -0.24,
+    2.8,
+    0.55,
+    0.7,
+    0.48,
+    0.6,
+    0.44,
+    0.8
+   ],
+   "so_cap_duong": 9
+  },
+  "TB4": {
+   "gia_tri": [
+    0.67,
+    0.76,
+    0.06,
+    0.91,
+    0.81,
+    0.26,
+    0.75,
+    1.17,
+    0.43,
+    0.56
+   ],
+   "so_cap_duong": 10
+  }
+ },
+ "theo_do_giong_voi_train_sach": {
+  "0-0.9": {
+   "luot_cham": 3253,
+   "loi_sach_TB4": 3.98,
+   "tang_ti_le_dung_TB4": [
+    1.7066,
+    1.0833,
+    2.3755
+   ],
+   "tang_ti_le_dung_toan_mang": [
+    2.2004,
+    1.002,
+    3.5928
+   ]
+  },
+  "0.9-0.95": {
+   "luot_cham": 1353,
+   "loi_sach_TB4": 1.73,
+   "tang_ti_le_dung_TB4": [
+    0.6408,
+    0.1331,
+    1.2215
+   ],
+   "tang_ti_le_dung_toan_mang": [
+    0.5804,
+    -0.4571,
+    1.7696
+   ]
+  },
+  "0.95-0.98": {
+   "luot_cham": 654,
+   "loi_sach_TB4": 1.4,
+   "tang_ti_le_dung_TB4": [
+    0.2524,
+    -0.5326,
+    1.1003
+   ],
+   "tang_ti_le_dung_toan_mang": [
+    0.0028,
+    -0.8696,
+    0.8732
+   ]
+  },
+  "0.98-1.01": {
+   "luot_cham": 270,
+   "loi_sach_TB4": 2.08,
+   "tang_ti_le_dung_TB4": [
+    0.4065,
+    -0.6187,
+    1.5815
+   ],
+   "tang_ti_le_dung_toan_mang": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "phut_moi_luot": {
+  "A|DINOv2 frozen": {
+   "so_luot": 30,
+   "phut": 0.1,
+   "giay_moi_epoch": 0.4,
+   "anh_train": 8590,
+   "tong_gio": 0.06
+  },
+  "A|ResNet18 finetune": {
+   "so_luot": 30,
+   "phut": 0.7,
+   "giay_moi_epoch": 2.5,
+   "anh_train": 8590,
+   "tong_gio": 0.35
+  },
+  "A|ResNet18 toan_mang": {
+   "so_luot": 30,
+   "phut": 3.4,
+   "giay_moi_epoch": 10.4,
+   "anh_train": 8590,
+   "tong_gio": 1.68
+  },
+  "abc|DINOv2 finetune": {
+   "so_luot": 20,
+   "phut": 2.2,
+   "giay_moi_epoch": 7.9,
+   "anh_train": 23434,
+   "tong_gio": 0.74
+  },
+  "abc|DINOv2 frozen": {
+   "so_luot": 20,
+   "phut": 0.3,
+   "giay_moi_epoch": 1.2,
+   "anh_train": 23434,
+   "tong_gio": 0.1
+  },
+  "abc|ResNet18 finetune": {
+   "so_luot": 20,
+   "phut": 1.8,
+   "giay_moi_epoch": 6.7,
+   "anh_train": 23434,
+   "tong_gio": 0.59
+  },
+  "abc|ResNet18 frozen": {
+   "so_luot": 20,
+   "phut": 0.3,
+   "giay_moi_epoch": 1.2,
+   "anh_train": 23434,
+   "tong_gio": 0.1
+  },
+  "abc|ResNet18 toan_mang": {
+   "so_luot": 20,
+   "phut": 8.0,
+   "giay_moi_epoch": 28.5,
+   "anh_train": 23434,
+   "tong_gio": 2.65
+  }
+ }
+}

@@ -1,0 +1,107 @@
+# Ảnh trùng và gần trùng trong phân loại rau quả tươi – hỏng
+
+*English: see [README.md](README.md).*
+
+Mã, danh sách dữ liệu, cách chia, dự đoán và kết quả của bài:
+
+> **Duplicate and near-duplicate images in fresh–rotten produce classification: what they add to test scores and why deleting them does not show it**
+> Nguyen Ngoc Anh, Tran Van Triet, Huynh Phuong Linh, Huynh Huu Hung
+
+Nhiều bộ ảnh rau quả công khai dùng lại ảnh của nhau. Vì vậy bản sao của một ảnh test thường lọt vào tập train, và điểm test cao lên nhờ mô hình đã thấy ảnh đó. Kho này giúp làm ba việc:
+
+1. Tìm ảnh trùng và gần trùng trong ba bộ dữ liệu Kaggle.
+2. Đo xem chúng nâng điểm lên bao nhiêu, trên cùng một tập ảnh test.
+3. Kiểm tra cách làm tắt "xóa ảnh trùng khỏi test". Cách này không đo được điều đó.
+
+**Kho không chứa ảnh chụp nào.** Mỗi ảnh được nhận ra bằng mã băm SHA-256 và đường dẫn trong bộ dữ liệu Kaggle.
+
+## Kết quả chính
+
+![Tỉ lệ ảnh test có ảnh họ hàng trong train](4_hinh/overlap.png)
+
+*Chia ngẫu nhiên 80:20 sau khi đã bỏ tệp giống hệt: vẫn còn nhiều ảnh test có họ hàng trong train.*
+
+- Bộ B chứa trọn 13.599 ảnh của bộ A.
+- Trong thư mục test có sẵn của A và B, ảnh nào cũng có bản sao hoặc phiên bản khác trong train.
+
+![Mức tăng điểm do ảnh họ hàng](4_hinh/gains.png)
+
+| Phép đo | Mức tăng Macro-F1 (điểm) | Khoảng 95% |
+|---|---|---|
+| Thí nghiệm đầu, 2 lớp (**so sánh được lên kế hoạch đầu tiên**) | 0,64 | 0,39 đến 0,89 |
+| Thí nghiệm thứ hai, 24 lớp | 1,72 | 1,35 đến 2,18 |
+| ResNet18, 24 lớp, 45 epoch, có tập kiểm định | 2,53 | 2,03 đến 3,09 |
+| Thư mục có sẵn của bộ A (một cách chia) | 1,19 | 0,75 đến 1,70 |
+| Thư mục có sẵn của bộ B (một cách chia) | 5,63 | 4,81 đến 6,55 |
+
+**Đừng so thẳng các dòng với nhau**, vì số lớp, loại ảnh và tỉ lệ ảnh bị dính khác nhau.
+
+![So cách xóa ảnh với mức tăng thật](4_hinh/deletion.png)
+
+- Xóa hết ảnh có họ hàng khỏi test: điểm giảm nhiều hơn mức tăng thật, vì ảnh còn lại khó hơn.
+- Chỉ xóa tệp giống hệt: điểm đứng yên, vì ảnh còn lại vẫn có phiên bản khác trong train.
+
+## Cách đo
+
+![Thiết kế thí nghiệm thứ hai](4_hinh/design.png)
+
+Các ảnh có họ hàng với nhau được gom thành *cụm*. Cụm có ảnh test được chia ngẫu nhiên thành hai nửa T và X. Tập train 1 giữ họ hàng của T, tập train 2 giữ họ hàng của X. Hai tập bằng nhau về số ảnh và số cụm. Mỗi ảnh test được chấm hai lần: một lần bởi mô hình đã thấy họ hàng của nó, một lần bởi mô hình chưa thấy.
+
+## Trong kho có gì
+
+| Thư mục, tệp | Nội dung |
+|---|---|
+| `1_du_lieu/` | Kế hoạch viết trước mỗi bước, cách chia, cụm ảnh, danh sách ảnh đem chấm |
+| `2_kaggle/*.ipynb` | Bảy notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm) |
+| `2_kaggle/ma_nguon/` | Mã nguồn của notebook và mã phân tích |
+| `3_ket_qua/notebook_1/` | Mã băm của cả 69.555 tệp |
+| `3_ket_qua/notebook_3/anh.csv` | **Bảng chính:** mỗi dòng là một trong 33.981 ảnh khác nhau |
+| `3_ket_qua/notebook_4/`, `goi_cd/`, `goi_G/`, `goi_H/` | Dự đoán, cấu hình và kết quả của từng lượt chạy |
+| `3_ket_qua/goi_E/`, `goi_F/` | Điểm giống nhau theo máy dò thứ hai và theo SSCD |
+| `3_ket_qua/so_lieu_*.json` | Các số khác dùng trong bài |
+| `4_hinh/` | Bốn biểu đồ ở trên và mã vẽ. Không có ảnh chụp |
+| `kiem_goi.py`, `SHA256SUMS.txt` | Kiểm tệp có nguyên vẹn không, và so số tính lại với số đã lưu |
+
+Bảng mô tả từng tệp mã, từng cột và từng từ viết tắt có trong [README.md](README.md).
+
+## Tính lại các số (không cần GPU, không cần ảnh)
+
+```bash
+git clone https://github.com/NNA11111111/DG37_Dotuoitraicay.git
+cd DG37_Dotuoitraicay
+pip install -r requirements.txt
+python -B kiem_goi.py truoc          # kiểm tệp, giữ một bản kết quả cũ
+cd 2_kaggle/ma_nguon
+python -B phan_tich_goi_cd.py        # thí nghiệm thứ hai
+python -B phan_tich_goi_F.py         # kiểm bằng SSCD
+python -B phan_tich_goi_G.py         # chạy thêm, nhóm đầu (vài phút)
+python -B phan_tich_goi_H.py         # thư mục có sẵn và 45 epoch (vài phút)
+python -B kiem_gop_y_v12.py          # tỉ lệ ảnh test có họ hàng
+python -B kiem_gop_y_v13.py          # xóa ảnh so với mức tăng, cùng đơn vị
+cd ../..
+python -B kiem_goi.py sau            # so số mới với số đã lưu, phải ra 0.0
+```
+
+## Huấn luyện lại
+
+1. Vào Kaggle, tạo notebook rồi nhập tệp `.ipynb`.
+2. Thêm ba bộ dữ liệu bên dưới, và kết quả của các notebook trước nếu ô đầu tiên yêu cầu.
+3. Bật *GPU T4 x2* và *Internet*, rồi bấm chạy hết.
+
+| Tên trong bài | Bộ dữ liệu Kaggle | Giấy phép ghi trên Kaggle |
+|---|---|---|
+| A | `sriramr/fruits-fresh-and-rotten-for-classification` | không rõ |
+| B | `swoyam2609/fresh-and-stale-classification` | CDLA-Permissive 1.0 |
+| C | `muhriddinmuxiddinov/fruits-and-vegetables-dataset` | CC0 |
+
+## Những điều cần nhớ khi dùng
+
+- Quan hệ họ hàng là do máy suy ra, chưa có chuẩn vàng. Tập train "sạch" vẫn còn sót ảnh giống: 27% ở thí nghiệm đầu và 11% ở thí nghiệm thứ hai, theo SSCD.
+- Theo SSCD, 60% ảnh đối chứng của thí nghiệm đầu cũng có ảnh giống trong train. Bỏ chúng đi thì mức tăng còn 0,56 điểm, và khoảng thận trọng khi đó chứa 0.
+- Nhãn lấy từ tên thư mục, chưa kiểm bằng mắt.
+- Chưa có bộ ảnh test độc lập. Chưa chạy lại mô hình của bài báo nào khác.
+- Kế hoạch viết trước từng bước nhưng không đăng ký công khai. Kế hoạch sau được viết khi đã biết kết quả trước.
+
+## Giấy phép
+
+Mã: MIT. Danh sách, cách chia, dự đoán và kết quả: CC BY 4.0. Ảnh chụp thuộc về chủ của chúng và không nằm trong kho.

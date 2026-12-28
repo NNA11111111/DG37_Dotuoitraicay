@@ -1,0 +1,103 @@
+{
+ "cau_hinh": {
+  "giao_thuc": "goi1",
+  "ma_goi": "bd1ea6036a60c50c",
+  "ma_ke_hoach": "148808e5909569fb",
+  "che_do": "day_du",
+  "nhom": "abc",
+  "cap": 3,
+  "ben": "sach",
+  "mang": "ResNet18",
+  "kieu": "toan_mang",
+  "seed": 1003,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "chon_epoch_theo": "epoch cuoi",
+  "dino_ref": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "resnet_weights": "IMAGENET1K_V1"
+ },
+ "so_anh_train": 23372,
+ "lich_su": [
+  {
+   "epoch": 1,
+   "train_loss": 0.12379101712920375,
+   "giay": 28.813
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.04481677398603297,
+   "giay": 28.739
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.03801636807665155,
+   "giay": 28.691
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.025714786130639763,
+   "giay": 28.613
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.025214022078702613,
+   "giay": 28.557
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.027077453707293985,
+   "giay": 28.553
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.019275519694038273,
+   "giay": 28.514
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.016564730399890894,
+   "giay": 28.504
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.011923445754318068,
+   "giay": 28.458
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.020234992768122646,
+   "giay": 28.449
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.01772570801825836,
+   "giay": 28.447
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.011750889297790893,
+   "giay": 28.461
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.015212479956485057,
+   "giay": 28.445
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.008309192778250951,
+   "giay": 28.408
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.014302196434134594,
+   "giay": 28.527
+  }
+ ],
+ "giay_ca_luot": 474.5,
+ "torch": "2.11.0+cu130",
+ "thiet_bi": "Tesla T4"
+}

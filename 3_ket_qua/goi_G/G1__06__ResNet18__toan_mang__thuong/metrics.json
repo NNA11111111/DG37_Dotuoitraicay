@@ -1,0 +1,109 @@
+{
+ "cau_hinh": {
+  "giao_thuc": "goi_G",
+  "phan": "G1",
+  "cap": 6,
+  "train": "thuong",
+  "cau_hinh": "ResNet18__toan_mang",
+  "ma_goi": "bd1ea6036a60c50c",
+  "ma_chia": "5758812ea28d52e7",
+  "ma_ke_hoach": "3d6fa0fd7ba32da6",
+  "ma_nguon": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "trong_so": "IMAGENET1K_V1",
+  "chon_epoch_theo": "epoch cuoi",
+  "mang": "ResNet18",
+  "kieu": "toan_mang",
+  "so_lop": 2,
+  "tang_cuong": false,
+  "seed": 1006,
+  "epochs": 15,
+  "batch": 32,
+  "dino_ref": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+ },
+ "so_anh_train": 27181,
+ "so_anh_test": 6800,
+ "lich_su": [
+  {
+   "epoch": 1,
+   "train_loss": 0.10846573986941706,
+   "giay": 31.318
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.04984348988033921,
+   "giay": 31.322
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.031579261101361014,
+   "giay": 31.342
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.02553524695056404,
+   "giay": 31.35
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.023405382497338444,
+   "giay": 31.276
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.021034253915016465,
+   "giay": 31.222
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.016370489609512963,
+   "giay": 31.187
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.019502195370416146,
+   "giay": 31.205
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.016648197212666936,
+   "giay": 31.228
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.01422078384652595,
+   "giay": 31.22
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.010083643964950815,
+   "giay": 31.242
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.015801231968390145,
+   "giay": 31.224
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.009583695054751595,
+   "giay": 31.212
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.015508508652427823,
+   "giay": 31.223
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.009937656745448912,
+   "giay": 31.256
+  }
+ ],
+ "ti_le_dung_test": 0.99015,
+ "giay_ca_luot": 477.3,
+ "torch": "2.11.0+cu130",
+ "thiet_bi": "Tesla T4"
+}

@@ -1,0 +1,19 @@
+{
+ "ghi_chu": "Thăm dò, làm sau khi thấy kết quả. Chỉ có số trung bình, không có khoảng tin cậy.",
+ "thi_nghiem_1": {
+  "tat_ca_anh": 0.6375,
+  "anh_da_kiem_trong_so_cu": 0.9423,
+  "ti_trong_lien_quan_truoc": 45.4,
+  "ti_trong_lien_quan_sau_loc": 58.7,
+  "anh_da_kiem_cung_ti_trong_nhu_truoc": 0.7496,
+  "chi_bo_anh_lien_quan_con_sot": 0.6758
+ },
+ "thi_nghiem_3": {
+  "tat_ca_anh": 1.7233,
+  "anh_da_kiem_trong_so_cu": 1.8972,
+  "ti_trong_lien_quan_truoc": 65.7,
+  "ti_trong_lien_quan_sau_loc": 67.8,
+  "anh_da_kiem_cung_ti_trong_nhu_truoc": 1.8364,
+  "chi_bo_anh_lien_quan_con_sot": 1.8127
+ }
+}

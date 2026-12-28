@@ -1,0 +1,117 @@
+{
+ "cau_hinh": {
+  "giao_thuc": "goi_G",
+  "phan": "G3",
+  "cap": 8,
+  "train": 2,
+  "cau_hinh": "mbv2_24_tc",
+  "ma_goi": "bd1ea6036a60c50c",
+  "ma_chia": "5758812ea28d52e7",
+  "ma_ke_hoach": "3d6fa0fd7ba32da6",
+  "ma_nguon": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "trong_so": "IMAGENET1K_V1",
+  "chon_epoch_theo": "epoch cuoi",
+  "mang": "MobileNetV2",
+  "kieu": "toan_mang",
+  "so_lop": 24,
+  "tang_cuong": true,
+  "seed": 3008,
+  "epochs": 15,
+  "batch": 32,
+  "epoch_luu": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   11,
+   15
+  ]
+ },
+ "so_anh_train": 22455,
+ "so_anh_test": 6790,
+ "lich_su": [
+  {
+   "epoch": 1,
+   "train_loss": 0.9685737795034514,
+   "giay": 49.46
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.23606435962202182,
+   "giay": 39.43
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.173314739287603,
+   "giay": 39.67
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.143340598297289,
+   "giay": 39.94
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.10271560916972834,
+   "giay": 39.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.09669241912644734,
+   "giay": 39.64
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.07214858319068693,
+   "giay": 39.49
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.05707378841885159,
+   "giay": 39.5
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.04883146827509185,
+   "giay": 39.49
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.03527247094014418,
+   "giay": 39.46
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.025013109443713818,
+   "giay": 39.43
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.02186465215587425,
+   "giay": 39.41
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.020716344527161965,
+   "giay": 39.4
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.014466398889358578,
+   "giay": 39.44
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.016060086481556865,
+   "giay": 39.39
+  }
+ ],
+ "ti_le_dung_test": 0.97717,
+ "giay_ca_luot": 627.5,
+ "torch": "2.11.0+cu130",
+ "thiet_bi": "Tesla T4"
+}

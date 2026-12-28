@@ -1,0 +1,19 @@
+{
+ "ma_goi_f": "afe8f291c8e58f84",
+ "ma_danh_sach_anh": "3052163593d522b2b60f9b60c7b982026f8d3aa9f16fa44428a234f9c894af2c",
+ "so_cap": 55813,
+ "cap_theo_diem": {
+  "tu_0.8": 17742,
+  "0.5_den_0.8": 23071,
+  "0.3_den_0.5": 5000,
+  "duoi_0.3": 10000
+ },
+ "ung_vien_mau": {
+  "1_cung_anh_goc": 97158,
+  "2_ma_bam_va_may_do": 3604,
+  "3_ma_bam_bo_sot": 3984,
+  "4_chup_lien_nhau": 34,
+  "5_ma_bam_noi_nham": 17522,
+  "6_nghi_ngo": 21331
+ }
+}

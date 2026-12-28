@@ -1,0 +1,18 @@
+{
+ "ma_ke_hoach": "52a7713c18c8d425",
+ "ma_goi": "bd1ea6036a60c50c",
+ "ma_nguon": "a0d6bfb06a3d0ab4",
+ "so_anh": 33981,
+ "so_cap": 373843,
+ "bo_vi_het_gio": 0,
+ "nguong": {
+  "diem": 0.92,
+  "diem_chat": 0.9349,
+  "so_cap_dat_nguong": {
+   "khac_loai": 4783,
+   "xa_gio": 25377
+  }
+ },
+ "so_gpu": 2,
+ "phut": 110.9
+}

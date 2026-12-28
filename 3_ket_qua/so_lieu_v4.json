@@ -1,0 +1,77 @@
+{
+ "A": {
+  "moi_tep": {
+   "tep": 27198,
+   "anh": 13599,
+   "trung_byte": 88.85,
+   "lien_quan": 100.0,
+   "sd": 0.0
+  },
+  "bo_trung_byte": {
+   "tep": 13599,
+   "anh": 13599,
+   "trung_byte": 0.0,
+   "lien_quan": 100.0,
+   "sd": 0.0
+  }
+ },
+ "B": {
+  "moi_tep": {
+   "tep": 30357,
+   "anh": 23070,
+   "trung_byte": 36.07,
+   "lien_quan": 96.4,
+   "sd": 0.22
+  },
+  "bo_trung_byte": {
+   "tep": 23070,
+   "anh": 23070,
+   "trung_byte": 0.0,
+   "lien_quan": 92.75,
+   "sd": 0.33
+  }
+ },
+ "C": {
+  "moi_tep": {
+   "tep": 11995,
+   "anh": 11766,
+   "trung_byte": 3.01,
+   "lien_quan": 25.21,
+   "sd": 0.7
+  },
+  "bo_trung_byte": {
+   "tep": 11766,
+   "anh": 11766,
+   "trung_byte": 0.0,
+   "lien_quan": 23.14,
+   "sd": 0.71
+  }
+ },
+ "ABC": {
+  "moi_tep": {
+   "tep": 69550,
+   "anh": 33981,
+   "trung_byte": 68.0,
+   "lien_quan": 83.67,
+   "sd": 0.26
+  },
+  "bo_trung_byte": {
+   "tep": 33981,
+   "anh": 33981,
+   "trung_byte": 0.0,
+   "lien_quan": 69.79,
+   "sd": 0.44
+  }
+ },
+ "anh_chung": {
+  "sriramr|sriramr": 13599,
+  "sriramr|swoyam2609": 13599,
+  "sriramr|muhriddin": 855,
+  "swoyam2609|sriramr": 13599,
+  "swoyam2609|swoyam2609": 23070,
+  "swoyam2609|muhriddin": 855,
+  "muhriddin|sriramr": 855,
+  "muhriddin|swoyam2609": 855,
+  "muhriddin|muhriddin": 11766
+ }
+}

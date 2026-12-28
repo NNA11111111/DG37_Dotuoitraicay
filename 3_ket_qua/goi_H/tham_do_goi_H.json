@@ -1,0 +1,76 @@
+{
+ "ghi_chu": "Thăm dò, làm sau khi thấy kết quả. Không có khoảng tin cậy.",
+ "B": {
+  "MUC_TANG_[macro_f1,do_chinh_xac]": [
+   5.628,
+   4.794
+  ],
+  "anh_sai_moi_luot": 4,
+  "chiem_%_so_loi_khi_khong_co": 3.6,
+  "dung_khi_co_ho_hang_%": 100.0,
+  "chi_nham_tuoi_hong_%": 77.5,
+  "theo_lop": {
+   "Fresh Potato": 2,
+   "Rotten Cucumber": 2
+  },
+  "MUC_TANG_bo_cac_anh_do": [
+   5.443,
+   4.628
+  ],
+  "muc_tang_do_chinh_xac_theo_lop": {
+   "Fresh Apple": 3.0,
+   "Fresh Banana": 0.08,
+   "Fresh Cucumber": 4.51,
+   "Fresh Okra": 7.05,
+   "Fresh Orange": 1.77,
+   "Fresh Potato": 4.7,
+   "Fresh Tomato": 1.86,
+   "Rotten Apple": 3.18,
+   "Rotten Banana": 0.98,
+   "Rotten Cucumber": 15.25,
+   "Rotten Okra": 20.41,
+   "Rotten Orange": 4.62,
+   "Rotten Potato": 6.89,
+   "Rotten Tomato": 4.14
+  },
+  "muc_tang_bo_tung_loai_qua": {
+   "Apple": 5.946,
+   "Banana": 6.428,
+   "Cucumber": 4.514,
+   "Okra": 4.026,
+   "Orange": 6.03,
+   "Potato": 5.303,
+   "Tomato": 5.955
+  },
+  "ti_le_anh_train_moi_nua_tren_nguyen_ban": 0.683
+ },
+ "A": {
+  "MUC_TANG_[macro_f1,do_chinh_xac]": [
+   1.192,
+   1.223
+  ],
+  "anh_sai_moi_luot": 0,
+  "chiem_%_so_loi_khi_khong_co": 0.0,
+  "dung_khi_co_ho_hang_%": null,
+  "chi_nham_tuoi_hong_%": null,
+  "theo_lop": {},
+  "MUC_TANG_bo_cac_anh_do": [
+   1.192,
+   1.223
+  ],
+  "muc_tang_do_chinh_xac_theo_lop": {
+   "Fresh Apple": 1.09,
+   "Fresh Banana": 0.09,
+   "Fresh Orange": 0.85,
+   "Rotten Apple": 1.94,
+   "Rotten Banana": 0.0,
+   "Rotten Orange": 3.1
+  },
+  "muc_tang_bo_tung_loai_qua": {
+   "Apple": 0.774,
+   "Banana": 1.765,
+   "Orange": 0.763
+  },
+  "ti_le_anh_train_moi_nua_tren_nguyen_ban": 0.577
+ }
+}

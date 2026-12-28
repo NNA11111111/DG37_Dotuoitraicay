@@ -1,0 +1,109 @@
+{
+ "cau_hinh": {
+  "giao_thuc": "goi_G",
+  "phan": "G1",
+  "cap": 6,
+  "train": "thuong",
+  "cau_hinh": "ResNet18__frozen",
+  "ma_goi": "bd1ea6036a60c50c",
+  "ma_chia": "5758812ea28d52e7",
+  "ma_ke_hoach": "3d6fa0fd7ba32da6",
+  "ma_nguon": "ce6493bbbb354c97",
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "trong_so": "IMAGENET1K_V1",
+  "chon_epoch_theo": "epoch cuoi",
+  "mang": "ResNet18",
+  "kieu": "frozen",
+  "so_lop": 2,
+  "tang_cuong": false,
+  "seed": 1006,
+  "epochs": 15,
+  "batch": 32,
+  "dino_ref": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+ },
+ "so_anh_train": 27181,
+ "so_anh_test": 6800,
+ "lich_su": [
+  {
+   "epoch": 1,
+   "train_loss": 0.2570221709615632,
+   "giay": 1.372
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.18831030507868549,
+   "giay": 1.307
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.17477249589557042,
+   "giay": 1.309
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.166785385184044,
+   "giay": 1.39
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.16231118330589384,
+   "giay": 1.306
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.15864831045813252,
+   "giay": 1.337
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.15537764704090173,
+   "giay": 1.325
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.1522670973347651,
+   "giay": 1.304
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.15280961209691513,
+   "giay": 1.339
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.14957135585289358,
+   "giay": 1.281
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.14795838042313564,
+   "giay": 1.335
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.1473683237630376,
+   "giay": 1.279
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.14516083658506862,
+   "giay": 1.309
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.14528951318246203,
+   "giay": 1.317
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.14507927973009638,
+   "giay": 1.319
+  }
+ ],
+ "ti_le_dung_test": 0.93559,
+ "giay_ca_luot": 19.8,
+ "torch": "2.11.0+cu130",
+ "thiet_bi": "Tesla T4"
+}

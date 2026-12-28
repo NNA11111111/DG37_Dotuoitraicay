@@ -1,0 +1,227 @@
+{
+ "ma_chia_h": "4b48f702af31b6b5",
+ "so_anh": 33981,
+ "H1": [
+  {
+   "bo": "A",
+   "lan": 0,
+   "anh_train_goc": 10901,
+   "anh_test_goc": 2698,
+   "train_moi_ben": 6294,
+   "cum_test": 1088,
+   "cum_du_dieu_kien": 1088,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 0,
+   "cham": 1084,
+   "cham_ten": 1084
+  },
+  {
+   "bo": "A",
+   "lan": 1,
+   "anh_train_goc": 10901,
+   "anh_test_goc": 2698,
+   "train_moi_ben": 6294,
+   "cum_test": 1088,
+   "cum_du_dieu_kien": 1088,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 0,
+   "cham": 1084,
+   "cham_ten": 1084
+  },
+  {
+   "bo": "A",
+   "lan": 2,
+   "anh_train_goc": 10901,
+   "anh_test_goc": 2698,
+   "train_moi_ben": 6294,
+   "cum_test": 1088,
+   "cum_du_dieu_kien": 1088,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 0,
+   "cham": 1084,
+   "cham_ten": 1084
+  },
+  {
+   "bo": "A",
+   "lan": 3,
+   "anh_train_goc": 10901,
+   "anh_test_goc": 2698,
+   "train_moi_ben": 6299,
+   "cum_test": 1088,
+   "cum_du_dieu_kien": 1088,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 0,
+   "cham": 1084,
+   "cham_ten": 1084
+  },
+  {
+   "bo": "A",
+   "lan": 4,
+   "anh_train_goc": 10901,
+   "anh_test_goc": 2698,
+   "train_moi_ben": 6294,
+   "cum_test": 1088,
+   "cum_du_dieu_kien": 1088,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 0,
+   "cham": 1084,
+   "cham_ten": 1084
+  },
+  {
+   "bo": "B",
+   "lan": 0,
+   "anh_train_goc": 20372,
+   "anh_test_goc": 6737,
+   "train_moi_ben": 13904,
+   "cum_test": 2318,
+   "cum_du_dieu_kien": 2293,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 25,
+   "cham": 2286,
+   "cham_byte": 1445,
+   "cham_ten": 834,
+   "cham_may_do": 7
+  },
+  {
+   "bo": "B",
+   "lan": 1,
+   "anh_train_goc": 20372,
+   "anh_test_goc": 6737,
+   "train_moi_ben": 13896,
+   "cum_test": 2318,
+   "cum_du_dieu_kien": 2293,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 25,
+   "cham": 2286,
+   "cham_byte": 1456,
+   "cham_ten": 819,
+   "cham_may_do": 11
+  },
+  {
+   "bo": "B",
+   "lan": 2,
+   "anh_train_goc": 20372,
+   "anh_test_goc": 6737,
+   "train_moi_ben": 13896,
+   "cum_test": 2318,
+   "cum_du_dieu_kien": 2293,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 25,
+   "cham": 2286,
+   "cham_byte": 1464,
+   "cham_ten": 816,
+   "cham_may_do": 6
+  },
+  {
+   "bo": "B",
+   "lan": 3,
+   "anh_train_goc": 20372,
+   "anh_test_goc": 6737,
+   "train_moi_ben": 13896,
+   "cum_test": 2318,
+   "cum_du_dieu_kien": 2293,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 25,
+   "cham": 2286,
+   "cham_byte": 1447,
+   "cham_ten": 832,
+   "cham_may_do": 7
+  },
+  {
+   "bo": "B",
+   "lan": 4,
+   "anh_train_goc": 20372,
+   "anh_test_goc": 6737,
+   "train_moi_ben": 13896,
+   "cum_test": 2318,
+   "cum_du_dieu_kien": 2293,
+   "cum_qua_to": 2,
+   "cum_nhieu_nhom": 25,
+   "cham": 2286,
+   "cham_byte": 1460,
+   "cham_ten": 820,
+   "cham_may_do": 6
+  }
+ ],
+ "H2": [
+  {
+   "cap": 0,
+   "val": 2243,
+   "cum_val": 1271,
+   "nhom_val": 22,
+   "train_con": 20392
+  },
+  {
+   "cap": 1,
+   "val": 2226,
+   "cum_val": 1265,
+   "nhom_val": 22,
+   "train_con": 20267
+  },
+  {
+   "cap": 2,
+   "val": 2220,
+   "cum_val": 1275,
+   "nhom_val": 22,
+   "train_con": 20246
+  },
+  {
+   "cap": 3,
+   "val": 2225,
+   "cum_val": 1272,
+   "nhom_val": 22,
+   "train_con": 20424
+  },
+  {
+   "cap": 4,
+   "val": 2224,
+   "cum_val": 1327,
+   "nhom_val": 22,
+   "train_con": 20258
+  },
+  {
+   "cap": 5,
+   "val": 2229,
+   "cum_val": 1294,
+   "nhom_val": 22,
+   "train_con": 20314
+  },
+  {
+   "cap": 6,
+   "val": 2243,
+   "cum_val": 1306,
+   "nhom_val": 22,
+   "train_con": 20266
+  },
+  {
+   "cap": 7,
+   "val": 2232,
+   "cum_val": 1346,
+   "nhom_val": 22,
+   "train_con": 20245
+  },
+  {
+   "cap": 8,
+   "val": 2224,
+   "cum_val": 1299,
+   "nhom_val": 22,
+   "train_con": 20231
+  },
+  {
+   "cap": 9,
+   "val": 2252,
+   "cum_val": 1309,
+   "nhom_val": 23,
+   "train_con": 20284
+  }
+ ],
+ "da_kiem": [
+  "H1: hai tập train bằng nhau về số ảnh và số cụm trong từng nhóm",
+  "H1: mỗi cụm chấm một ảnh",
+  "H1: mỗi ảnh chấm có họ hàng chắc chắn ở một tập và không có ảnh cùng cụm ở tập kia",
+  "H1: ảnh train lấy từ thư mục train, ảnh chấm lấy từ thư mục test",
+  "H2: hai tập train còn lại vẫn bằng nhau trong từng nhóm, đủ 24 lớp",
+  "H2: tập kiểm định không có ảnh cùng cụm với test hay với phần train còn lại",
+  "H2: tập kiểm định nằm trong phần chung của hai tập train"
+ ]
+}

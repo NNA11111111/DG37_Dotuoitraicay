@@ -1,0 +1,271 @@
+{
+ "ghi_chu": "Kiểm độc lập bằng sklearn, chỉ có số trung bình.",
+ "a": {
+  "diem": {
+   "anh": {
+    "TB4": 97.2225,
+    "ResNet18 toan_mang": 98.9743
+   },
+   "cum": {
+    "TB4": 96.6247,
+    "ResNet18 toan_mang": 98.5344
+   },
+   "cham": {
+    "TB4": 96.6321,
+    "ResNet18 toan_mang": 98.6122
+   },
+   "khong_ho_hang": {
+    "TB4": 95.3008,
+    "ResNet18 toan_mang": 97.589
+   },
+   "ghep": {
+    "TB4": 97.3849,
+    "ResNet18 toan_mang": 98.874
+   },
+   "sach": {
+    "TB4": 96.1683,
+    "ResNet18 toan_mang": 97.6465
+   },
+   "ro": {
+    "TB4": 96.8057,
+    "ResNet18 toan_mang": 98.395
+   },
+   "lq": {
+    "TB4": 98.1045,
+    "ResNet18 toan_mang": 99.7809
+   },
+   "lq_sach": {
+    "TB4": 96.941,
+    "ResNet18 toan_mang": 98.0104
+   },
+   "lq_ro": {
+    "TB4": 98.1596,
+    "ResNet18 toan_mang": 99.4511
+   },
+   "dc": {
+    "TB4": 95.3277,
+    "ResNet18 toan_mang": 97.61
+   },
+   "dc_sach": {
+    "TB4": 95.4393,
+    "ResNet18 toan_mang": 97.276
+   },
+   "dc_ro": {
+    "TB4": 95.6046,
+    "ResNet18 toan_mang": 97.477
+   },
+   "co_ho_hang": {
+    "TB4": 69.8219,
+    "ResNet18 toan_mang": 69.8219
+   }
+  },
+  "do_thang_tru_ghep": {
+   "TB4": -0.1624,
+   "ResNet18 toan_mang": 0.1003
+  },
+  "G": {
+   "TB4": 1.0542,
+   "ResNet18 toan_mang": 1.3278
+  },
+  "R": {
+   "TB4": 0.5978,
+   "ResNet18 toan_mang": 0.4399
+  },
+  "M": {
+   "TB4": -0.0074,
+   "ResNet18 toan_mang": -0.0778
+  },
+  "Delta_thuong": {
+   "TB4": 0.4638,
+   "ResNet18 toan_mang": 0.9657
+  },
+  "Delta_cu": {
+   "TB4": 0.6374,
+   "ResNet18 toan_mang": 0.7485
+  },
+  "Delta_thuong_doi_chung": {
+   "TB4": -0.1116,
+   "ResNet18 toan_mang": 0.334
+  },
+  "Delta_thuong_lien_quan": {
+   "TB4": 1.1635,
+   "ResNet18 toan_mang": 1.7705
+  },
+  "Delta_cu_lien_quan": {
+   "TB4": 1.2186,
+   "ResNet18 toan_mang": 1.4407
+  },
+  "xoa_khoi_test": {
+   "TB4": 1.9217,
+   "ResNet18 toan_mang": 1.3853
+  }
+ },
+ "so_lop": 22,
+ "bcd": {
+  "MobileNetV2": {
+   "co": 96.6341,
+   "khong": 94.4851,
+   "muc_tang": 2.149,
+   "loi_mat_di": 85.42,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi": {
+   "co": 96.6396,
+   "khong": 94.4296,
+   "muc_tang": 2.21,
+   "loi_mat_di": 90.62,
+   "so_cap_duong": 10
+  },
+  "ResNet18": {
+   "co": 96.6581,
+   "khong": 94.5479,
+   "muc_tang": 2.1102,
+   "loi_mat_di": 89.31,
+   "so_cap_duong": 10
+  },
+  "ConvNeXt-Tiny": {
+   "co": 97.7262,
+   "khong": 96.3897,
+   "muc_tang": 1.3365,
+   "loi_mat_di": 93.09,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep1": {
+   "co": 87.0214,
+   "khong": 86.0473,
+   "muc_tang": 0.9741,
+   "loi_mat_di": 18.08,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep2": {
+   "co": 91.3957,
+   "khong": 89.6604,
+   "muc_tang": 1.7354,
+   "loi_mat_di": 39.26,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep3": {
+   "co": 92.3084,
+   "khong": 90.5792,
+   "muc_tang": 1.7291,
+   "loi_mat_di": 43.41,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep5": {
+   "co": 93.1749,
+   "khong": 91.0071,
+   "muc_tang": 2.1678,
+   "loi_mat_di": 55.47,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep8": {
+   "co": 95.5634,
+   "khong": 93.0201,
+   "muc_tang": 2.5433,
+   "loi_mat_di": 76.29,
+   "so_cap_duong": 10
+  },
+  "MobileNetV2 ep11": {
+   "co": 96.3004,
+   "khong": 94.0599,
+   "muc_tang": 2.2405,
+   "loi_mat_di": 84.38,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep1": {
+   "co": 86.1632,
+   "khong": 84.4117,
+   "muc_tang": 1.7516,
+   "loi_mat_di": 25.12,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep2": {
+   "co": 90.3385,
+   "khong": 88.1883,
+   "muc_tang": 2.1502,
+   "loi_mat_di": 40.97,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep3": {
+   "co": 91.6378,
+   "khong": 89.3818,
+   "muc_tang": 2.256,
+   "loi_mat_di": 49.51,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep5": {
+   "co": 93.107,
+   "khong": 90.6035,
+   "muc_tang": 2.5035,
+   "loi_mat_di": 62.08,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep8": {
+   "co": 95.0737,
+   "khong": 92.5814,
+   "muc_tang": 2.4924,
+   "loi_mat_di": 75.09,
+   "so_cap_duong": 10
+  },
+  "ResNet18 hat moi ep11": {
+   "co": 96.3519,
+   "khong": 94.2851,
+   "muc_tang": 2.0668,
+   "loi_mat_di": 85.04,
+   "so_cap_duong": 10
+  }
+ },
+ "hat_giong": {
+  "hieu": 0.0998,
+  "lech_chuan_do_hat": 0.2449,
+  "trung_binh_hai_hat": 2.1601
+ },
+ "thu_hang": {
+  "ConvNeXt-Tiny - ResNet18": {
+   "co": [
+    1.0681,
+    10
+   ],
+   "khong": [
+    1.8418,
+    10
+   ]
+  },
+  "ConvNeXt-Tiny - MobileNetV2": {
+   "co": [
+    1.092,
+    10
+   ],
+   "khong": [
+    1.9046,
+    10
+   ]
+  },
+  "ResNet18 - MobileNetV2": {
+   "co": [
+    0.024,
+    5
+   ],
+   "khong": [
+    0.0628,
+    5
+   ]
+  },
+  "ResNet18 hat moi - MobileNetV2": {
+   "co": [
+    0.0055,
+    5
+   ],
+   "khong": [
+    -0.0555,
+    5
+   ]
+  }
+ },
+ "d": {
+  "anh": 97.8418,
+  "tru_diem_khong_co": 3.2939,
+  "xoa_khoi_test": 5.9539,
+  "phan_tram_test_con_lai": 15.6146
+ }
+}
