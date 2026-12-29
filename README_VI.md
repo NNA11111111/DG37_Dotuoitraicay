@@ -28,13 +28,16 @@ Nhiều bộ ảnh rau quả công khai dùng lại ảnh của nhau. Vì vậy 
 
 | Phép đo | Mức tăng Macro-F1 (điểm) | Khoảng 95% |
 |---|---|---|
-| Thí nghiệm đầu, 2 lớp (**so sánh được lên kế hoạch đầu tiên**) | 0,64 | 0,39 đến 0,89 |
-| Thí nghiệm thứ hai, 24 lớp (**số đo chính**, chọn vì thiết kế tốt hơn, sau khi đã biết cả hai kết quả) | 1,72 | 1,35 đến 2,18 |
+| Thí nghiệm đầu, 2 lớp (**số chính theo các kế hoạch**) | 0,64 | 0,39 đến 0,89 |
+| Thí nghiệm thứ hai, 24 lớp (**số đo chính của bài**, chọn vì thiết kế tốt hơn, sau khi đã biết cả hai kết quả, trái với kế hoạch) | 1,72 | 1,35 đến 2,18 |
 | ResNet18, 24 lớp, 45 epoch, có tập kiểm định | 2,53 | 2,03 đến 3,09 |
+| Vision transformer (DeiT-S/16) học toàn mạng, 24 lớp, 5 trên 10 cách chia | 1,51 | 1,07 đến 2,02 |
 | Thư mục có sẵn của bộ A (một cách chia) | 1,19 | 0,75 đến 1,70 |
 | Thư mục có sẵn của bộ B (một cách chia) | 5,63 | 4,81 đến 6,55 |
 
 **Đừng so thẳng các dòng với nhau**, vì số lớp, loại ảnh và tỉ lệ ảnh bị dính khác nhau.
+
+Vision transformer được thêm sau cùng và không tính vào 1,72. Chỉ chạy năm cách chia vì hết giờ GPU; notebook dừng theo đồng hồ, không theo điểm. Trên đúng năm cách chia đó, ResNet18 tăng 1,87, ConvNeXt-Tiny 1,20 và MobileNetV2 2,00 điểm. Chưa thấy DeiT-S/16 khác rõ với mạng nào trong ba mạng này.
 
 Con số 1,72 thay đổi ra sao khi đổi từng thứ một (phân tích thăm dò):
 
@@ -64,11 +67,11 @@ Các ảnh có họ hàng với nhau được gom thành *cụm*. Cụm có ản
 | Thư mục, tệp | Nội dung |
 |---|---|
 | `1_du_lieu/` | Kế hoạch viết trước mỗi bước, cách chia, cụm ảnh, danh sách ảnh đem chấm |
-| `2_kaggle/*.ipynb` | Chín notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm), 11 (dựng trang xem nhãn; kết quả của nó có ảnh nên hãy để riêng tư), 12 (một vision transformer, **chưa có kết quả**; kế hoạch `1_du_lieu/KE_HOACH_GOI_V.md` được đăng trước khi biết kết quả) |
+| `2_kaggle/*.ipynb` | Chín notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm), 11 (dựng trang xem nhãn; kết quả của nó có ảnh nên hãy để riêng tư), 12 (một vision transformer; kế hoạch `1_du_lieu/KE_HOACH_GOI_V.md` được đăng trước khi biết kết quả) |
 | `2_kaggle/ma_nguon/` | Mã nguồn của notebook và mã phân tích |
 | `3_ket_qua/notebook_1/` | Mã băm của cả 69.555 tệp |
 | `3_ket_qua/notebook_3/anh.csv` | **Bảng chính:** mỗi dòng là một trong 33.981 ảnh khác nhau |
-| `3_ket_qua/notebook_4/`, `goi_cd/`, `goi_G/`, `goi_H/` | Dự đoán, cấu hình và kết quả của từng lượt chạy |
+| `3_ket_qua/notebook_4/`, `goi_cd/`, `goi_G/`, `goi_H/`, `goi_V/` | Dự đoán, cấu hình và kết quả của từng lượt chạy |
 | `3_ket_qua/goi_E/`, `goi_F/` | Điểm giống nhau theo máy dò thứ hai và theo SSCD |
 | `3_ket_qua/xem_nhan/` | Câu trả lời của hai người xem nhãn (đã ẩn tên) và kết quả |
 | `3_ket_qua/so_lieu_*.json` | Các số khác dùng trong bài |
@@ -94,6 +97,8 @@ python -B kiem_gop_y_v13.py          # xóa ảnh so với mức tăng, cùng đ
 python -B kiem_gop_y_v14.py          # so với nhãn của nhóm khác, tách bộ B theo loại bản sao (đọc hai tệp nhỏ trên mạng)
 python -B phan_tich_xem_nhan.py      # kết quả xem nhãn
 python -B kiem_gop_y_v15.py          # mức tăng khi bỏ nhãn sai, bỏ từng loại quả, ngưỡng 0,92
+python -B phan_tich_goi_V.py         # vision transformer (khoảng một phút)
+python -B kiem_gop_y_v16.py          # từng loại quả, vì sao xóa ảnh làm điểm giảm nhiều, nguồn ảnh, 45 so với 15 epoch
 cd ../..
 python -B kiem_goi.py sau            # so số mới với số đã lưu, phải ra 0.0
 ```
@@ -116,8 +121,9 @@ python -B kiem_goi.py sau            # so số mới với số đã lưu, phả
 - Theo SSCD, 60% ảnh đối chứng của thí nghiệm đầu cũng có ảnh giống trong train. Bỏ chúng đi thì mức tăng còn 0,56 điểm, và khoảng thận trọng khi đó chứa 0.
 - Nhãn lấy từ tên thư mục. Mới có 123 ảnh được hai người xem lại, một trong hai người là tác giả. Có thể còn nhãn sai khác.
 - Phần soát 300 cặp ảnh bằng mắt không đạt mức kiểm tra ở cả ba lượt (13, 12 và 12 trên 20 cặp biết trước, cần 18), nên không dùng.
-- Chưa có bộ ảnh test độc lập. Chưa chạy lại mô hình của bài báo nào khác.
-- Kế hoạch viết trước từng bước nhưng không đăng ký công khai. Kế hoạch sau được viết khi đã biết kết quả trước.
+- Chưa có bộ ảnh test độc lập. Chưa chạy lại mô hình của bài báo nào khác. Chưa thử mạng lớn hay mạng học trước trên dữ liệu lớn hơn ImageNet-1K rồi học lại toàn mạng.
+- Kế hoạch viết trước từng bước. Chỉ kế hoạch của vision transformer được đăng ở đây trước khi biết kết quả, các kế hoạch khác thì không. Kế hoạch sau được viết khi đã biết kết quả trước.
+- Các kế hoạch ghi số chính là 0,64. Bài lấy 1,72 làm số đo chính, tức là làm khác kế hoạch, và quyết định này có sau khi đã biết cả hai kết quả.
 
 ## Giấy phép
 
