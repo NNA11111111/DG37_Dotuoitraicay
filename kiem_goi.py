@@ -3,7 +3,7 @@
 import hashlib, json, sys
 from pathlib import Path
 
-G = Path(__file__).resolve().parent; luu = dict(reversed(x.split("  ", 1)) for x in (G / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()); KQ = ("3_ket_qua/goi_cd/ket_qua_goi_cd.json", "3_ket_qua/goi_F/ket_qua_goi_F.json", "3_ket_qua/goi_G/ket_qua_goi_G.json", "3_ket_qua/goi_G/kiem_goi_G.json", "3_ket_qua/so_lieu_kiem_gop_y_v9.json", "3_ket_qua/goi_H/ket_qua_goi_H.json", "3_ket_qua/goi_H/kiem_goi_H.json", "3_ket_qua/goi_H/tham_do_goi_H.json", "3_ket_qua/so_lieu_kiem_gop_y_v12.json", "3_ket_qua/so_lieu_kiem_gop_y_v13.json")
+G = Path(__file__).resolve().parent; luu = dict(reversed(x.split("  ", 1)) for x in (G / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()); KQ = ("3_ket_qua/goi_cd/ket_qua_goi_cd.json", "3_ket_qua/goi_F/ket_qua_goi_F.json", "3_ket_qua/goi_G/ket_qua_goi_G.json", "3_ket_qua/goi_G/kiem_goi_G.json", "3_ket_qua/so_lieu_kiem_gop_y_v9.json", "3_ket_qua/goi_H/ket_qua_goi_H.json", "3_ket_qua/goi_H/kiem_goi_H.json", "3_ket_qua/goi_H/tham_do_goi_H.json", "3_ket_qua/so_lieu_kiem_gop_y_v12.json", "3_ket_qua/so_lieu_kiem_gop_y_v13.json", "3_ket_qua/so_lieu_kiem_gop_y_v14.json")
 
 
 def so(a, b, p=""):

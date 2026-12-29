@@ -38,8 +38,8 @@ Nhiều bộ ảnh rau quả công khai dùng lại ảnh của nhau. Vì vậy 
 
 ![So cách xóa ảnh với mức tăng thật](4_hinh/deletion.png)
 
-- Xóa hết ảnh có họ hàng khỏi test: điểm giảm nhiều hơn mức tăng thật, vì ảnh còn lại khó hơn.
-- Chỉ xóa tệp giống hệt: điểm đứng yên, vì ảnh còn lại vẫn có phiên bản khác trong train.
+- Xóa hết ảnh có họ hàng khỏi test: điểm giảm bằng 1,3 đến 2,5 lần mức tăng, vì ảnh còn lại khó hơn. Phần giảm dư rõ ở hai trong ba phép so.
+- Chỉ xóa tệp giống hệt: điểm đứng yên, vì ảnh còn lại vẫn có phiên bản khác trong train và dễ hơn ảnh bị xóa.
 
 ## Cách đo
 
@@ -78,6 +78,7 @@ python -B phan_tich_goi_G.py         # chạy thêm, nhóm đầu (vài phút)
 python -B phan_tich_goi_H.py         # thư mục có sẵn và 45 epoch (vài phút)
 python -B kiem_gop_y_v12.py          # tỉ lệ ảnh test có họ hàng
 python -B kiem_gop_y_v13.py          # xóa ảnh so với mức tăng, cùng đơn vị
+python -B kiem_gop_y_v14.py          # so với nhãn của nhóm khác, tách bộ B theo loại bản sao (đọc hai tệp nhỏ trên mạng)
 cd ../..
 python -B kiem_goi.py sau            # so số mới với số đã lưu, phải ra 0.0
 ```
@@ -96,7 +97,7 @@ python -B kiem_goi.py sau            # so số mới với số đã lưu, phả
 
 ## Những điều cần nhớ khi dùng
 
-- Quan hệ họ hàng là do máy suy ra, chưa có chuẩn vàng. Tập train "sạch" vẫn còn sót ảnh giống: 27% ở thí nghiệm đầu và 11% ở thí nghiệm thứ hai, theo SSCD.
+- Quan hệ họ hàng là do máy suy ra, chưa có chuẩn vàng. Trên 161 cặp ảnh của bộ A đã được một nghiên cứu khác gắn nhãn bằng mắt ([doi:10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)), 41 trong 42 cặp mà máy dò thứ hai nối đúng là cùng một ảnh, nhưng nó bỏ sót 18 trong 59 cặp như vậy. Tập train "sạch" vẫn còn sót ảnh giống: 27% ở thí nghiệm đầu và 11% ở thí nghiệm thứ hai, theo SSCD.
 - Theo SSCD, 60% ảnh đối chứng của thí nghiệm đầu cũng có ảnh giống trong train. Bỏ chúng đi thì mức tăng còn 0,56 điểm, và khoảng thận trọng khi đó chứa 0.
 - Nhãn lấy từ tên thư mục, chưa kiểm bằng mắt.
 - Chưa có bộ ảnh test độc lập. Chưa chạy lại mô hình của bài báo nào khác.

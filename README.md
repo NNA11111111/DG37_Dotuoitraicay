@@ -57,7 +57,7 @@ With 24 classes, relatives removed 91% of the errors on the affected images. **D
 
 ![Deletion compared with the true gain](4_hinh/deletion.png)
 
-Deleting all related images overstates the gain, because the images that remain are harder. Deleting only identical files shows nothing, because the images that remain still have other versions in training. The only reliable check is to train again without the relatives and to score the same test images.
+Deleting all related images lowers the score by 1.3 to 2.5 times the gain, because the images that remain are harder. The excess is clear in two of three comparisons. Deleting only identical files shows nothing, for two reasons: the images that remain still have other versions in training, and they are easier than the deleted ones. The only reliable check is to train again without the relatives and to score the same test images.
 
 ## How the effect is measured
 
@@ -176,6 +176,7 @@ python -B tham_do_goi_H.py           # exploratory checks of the last group
 python -B kiem_gop_y_v9.py           # results by certainty of the link
 python -B kiem_gop_y_v12.py          # overlap by evidence, six classes of dataset A
 python -B kiem_gop_y_v13.py          # deletion against gain in the same unit, control images, SSCD check of the folders
+python -B kiem_gop_y_v14.py          # labels of another study, folders of B by type of copy, gain by SSCD similarity (reads two small files online)
 cd ../..
 python -B kiem_goi.py sau            # prints the largest difference between stored and new numbers (expected: 0.0)
 python -B 4_hinh/ve_hinh.py          # draws the charts of this README
@@ -191,6 +192,7 @@ Each analysis script overwrites its own JSON file in `3_ket_qua/`.
 | Certainty of the relatives (Table 5) | `so_lieu_kiem_gop_y_v9.json` | `kiem_gop_y_v9.py` |
 | Supplied folders, longer training (Table 6) | `goi_H/ket_qua_goi_H.json` | `phan_tich_goi_H.py` |
 | Deletion against gain (Table 7) | `so_lieu_kiem_gop_y_v13.json` | `kiem_gop_y_v13.py` |
+| Folders of B by type of copy (Sections 3.4, 3.5), gain by SSCD similarity (Section 3.3), check against published labels (Section 3.7) | `so_lieu_kiem_gop_y_v14.json` | `kiem_gop_y_v14.py` |
 | Detectors (Table 8) | `goi_E/*.json`, `goi_F/ket_qua_goi_F.json` | `phan_tich_goi_E.py`, `phan_tich_goi_F.py` |
 
 ## Train again
@@ -262,11 +264,12 @@ Values such as `[1.72, 1.35, 2.18]` are estimate, lower and upper limit of the 9
 
 ## Limits you should know
 
-- Relatives were inferred. Neither detector is a gold standard. SSCD still found matches for 27% (first experiment) and 11% (second experiment) of the related images in training sets meant to be clean.
+- Relatives were inferred. Neither detector is a gold standard. On 161 pairs of screenshots of dataset A that another study labelled by eye ([doi:10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)), 41 of the 42 links of the second detector at 0.80 show the same picture, and it misses 18 of 59 such pairs. The pairs were chosen by similarity and cover one dataset only. SSCD still found matches for 27% (first experiment) and 11% (second experiment) of the related images in training sets meant to be clean.
 - By SSCD, 60% of the control images of the first experiment also have a match in training. Without them the gain is 0.56 points, and the cautious interval then includes zero.
 - Labels come from folder names and were not checked by eye.
 - The three datasets share many images. No independently collected test set was used.
-- The value for dataset B rests on a single split.
+- The value for dataset B rests on a single split. There 64% of the scored images have an identical file in training; on the random splits identical files were removed first.
+- With 24 classes only 22 are scored, because all images of bitter gourd belong to clusters that are too large.
 - No published model was run again, so nothing here says how far a published score is inflated.
 
 ## Analysis plans
