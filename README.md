@@ -46,18 +46,44 @@ Dataset B contains **all** 13,599 distinct images of dataset A. In the test fold
 | Setting | Gain in Macro-F1 (points) | 95% interval |
 |---|---|---|
 | First experiment, 2 classes, mean of four configurations (**the comparison planned first**) | 0.64 | 0.39 to 0.89 |
-| Second experiment, 24 classes, mean of ResNet18 and ConvNeXt-Tiny | 1.72 | 1.35 to 2.18 |
+| Second experiment, 24 classes, mean of ResNet18 and ConvNeXt-Tiny (**main measurement**, chosen for its design after both results were known) | 1.72 | 1.35 to 2.18 |
 | ResNet18, 24 classes, 45 epochs with validation | 2.53 | 2.03 to 3.09 |
 | Supplied folders of dataset A (single split) | 1.19 | 0.75 to 1.70 |
 | Supplied folders of dataset B (single split) | 5.63 | 4.81 to 6.55 |
 
 With 24 classes, relatives removed 91% of the errors on the affected images. **Do not compare the rows directly.** They differ in classes, images and share of affected images.
 
+**What the value for 24 classes depends on.** Each row changes one thing; all are exploratory:
+
+| Mean of ResNet18 and ConvNeXt-Tiny, 24 classes | Gain (points) | 95% interval | Corrected *t* interval |
+|---|---|---|---|
+| As reported | 1.72 | 1.35 to 2.18 | 1.19 to 2.26 |
+| Images with wrong labels left out | 1.57 | 1.22 to 1.98 | 1.06 to 2.08 |
+| Wrong labels corrected for scoring, without retraining | 1.42 | 1.04 to 1.87 | 0.89 to 1.96 |
+| All cases left out that every model misclassified | 1.20 | 0.95 to 1.48 | 0.95 to 1.44 |
+| Images of okra left out | 1.15 | 0.88 to 1.45 | 0.86 to 1.43 |
+| Links by name or a score of at least 0.92 only | 1.89 | 1.41 to 2.50 | 1.14 to 2.65 |
+
+Two viewers looked at 123 images without seeing labels or predictions: the 83 images that all four models misclassified without relatives, and 40 control images. Of the 83, they judged 19 to be wrongly labelled and 46 to be labelled correctly; 18 remained unclear. Only images missed by every model were checked, so this is **not** the share of wrong labels in the datasets.
+
+**Certainty of the relatives.** Accuracy (%) on related images by the evidence for a relative in training:
+
+| Evidence | Images scored | Without relatives | With relatives | Gain (points) | Errors removed (%) |
+|---|---|---|---|---|---|
+| Second experiment: file name | 7,311 | 98.42 | 99.95 | 1.53 (1.05 to 2.09) | 97 (92 to 100) |
+| Second experiment: no file name, but SSCD match | 4,884 | 96.49 | 99.70 | 3.21 (2.39 to 4.13) | 92 (85 to 96) |
+| Second experiment: second detector only | 343 | 95.25 | 97.24 | 1.99 (−0.65 to 5.02) | 39 (−25 to 84) |
+| First experiment: file name | 3,941 | 97.70 | 98.79 | 1.09 (0.70 to 1.55) | 48 (36 to 58) |
+| First experiment: no file name, but SSCD match | 1,435 | 95.57 | 96.94 | 1.37 (0.51 to 2.25) | 31 (14 to 45) |
+| First experiment: hashes only | 154 | 91.44 | 93.97 | 2.53 (0.19 to 5.70) | 28 (2 to 50) |
+
+*Means over the two networks with 24 classes and over the four configurations of the first experiment. Images are counted over the ten splits. 95% intervals in brackets. Exploratory.*
+
 ### 3. Deleting test images does not measure this
 
 ![Deletion compared with the true gain](4_hinh/deletion.png)
 
-Deleting all related images overstates the gain, because the images that remain are harder. Deleting only identical files shows nothing, because the images that remain still have other versions in training. The only reliable check is to train again without the relatives and to score the same test images.
+Deleting all related images lowers the score by 1.3 to 2.5 times the gain, because the images that remain are harder. The excess is clear in two of three comparisons. Deleting only identical files shows nothing, for two reasons: the images that remain still have other versions in training, and they are easier than the deleted ones. The only reliable check is to train again without the relatives and to score the same test images.
 
 ## How the effect is measured
 
@@ -72,6 +98,7 @@ Deleting all related images overstates the gain, because the images that remain 
 | Second experiment | `goi_cd`; "Thí nghiệm 3" | 80 | 2 and 24 classes, 10 new splits, ResNet18 and ConvNeXt-Tiny, clusters from the second detector |
 | Runs added later, first group | `goi_G` | 100 | Ordinary splits, MobileNetV2, second seed |
 | Runs added later, last group | `goi_H` | 80 | Supplied folders of A and B; 45 epochs |
+| Vision transformer | `goi_V` | up to 20 | **Planned, no results yet.** DeiT-S/16 trained in full with 24 classes on the training sets of the second experiment |
 
 ## Folder guide
 
@@ -99,7 +126,10 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `KE_HOACH_GOI_CD.md` | Plan of the second experiment |
 | `KE_HOACH_GOI_F.md` | Plan of the check with SSCD |
 | `KE_HOACH_GOI_G.md`, `KE_HOACH_GOI_H.md` | Plans of the runs added later |
-| `KE_HOACH_SOAT_CAP.md` | Plan of a review of image pairs by eye. The review failed its own test and is not used |
+| `KE_HOACH_GOI_V.md` | Plan of the vision transformer runs, published before any of their results were known |
+| `KE_HOACH_SOAT_CAP.md` | Plan of a review of image pairs by eye. The review failed its own test and is not used (see [Analysis plans](#analysis-plans)) |
+| `KE_HOACH_XEM_NHAN.md` | Plan of the label check of 123 images, written after all training results were known |
+| `xem_nhan_danh_sach.csv`, `xem_nhan_khoa.csv` | Label check: list of the images, and key with group and label |
 | `goi_cd/chia_cd.npz` | Second experiment: cluster of every image (`cum`), test part and both training sets of each split (`00__test`, `00__1`, `00__2`, …) |
 | `goi_cd/cham_cd.csv` | Second experiment: scored images with group (`T`, `X`, `khong`), weight and type of evidence |
 | `goi_f/` | Pairs compared with SSCD |
@@ -116,6 +146,8 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `dg37-8-kiem-sscd.ipynb` | Check with SSCD | GPU |
 | `dg37-9-goi-g.ipynb` | Runs added later, first group (100 runs) | GPU |
 | `dg37-10-goi-h.ipynb` | Runs added later, last group (80 runs) | GPU |
+| `dg37-11-xem-nhan.ipynb` | Builds the page for the label check. Keep its output private, because it contains photographs | CPU |
+| `dg37-12-goi-v.ipynb` | Vision transformer (up to 20 runs). Stops by the clock, not by the scores | GPU |
 
 `2_kaggle/ma_nguon/` holds the source:
 
@@ -127,7 +159,9 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `dg37_goi_cd_chia.py`, `dg37_goi_cd.py` | Splits and training of the second experiment |
 | `dg37_goi_F_du_lieu.py`, `dg37_goi_F.py` | Pair list and similarity with SSCD |
 | `dg37_goi_G.py`, `dg37_goi_H_chia.py`, `dg37_goi_H.py` | The runs added later |
-| `nb3.py` … `nb10.py` | Cells of the notebooks as plain Python |
+| `dg37_goi_V.py`, `phan_tich_goi_V.py` | Vision transformer: training with the functions of the second experiment, and the planned analysis, written before the runs |
+| `chon_xem_nhan.py`, `trang_xem_nhan.html`, `phan_tich_xem_nhan.py` | Label check: choice of the images, viewing page without photographs, planned analysis |
+| `nb3.py` … `nb12.py` | Cells of the notebooks as plain Python |
 | `dg37_goi1_phan_tich.py`, `phan_tich_goi_*.py` | Planned analyses, with bootstrap intervals |
 | `kiem_goi_G.py`, `kiem_goi_H.py` | The same mean values, computed independently with scikit-learn |
 | `tham_do_*.py`, `kiem_gop_y_v*.py` | Exploratory analyses, made after results were known |
@@ -142,6 +176,7 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `notebook_4/` | Predictions, losses and settings of 190 runs; `ket_qua_goi1.json` |
 | `goi_cd/`, `goi_G/`, `goi_H/` | The same for the later runs, one folder for each run |
 | `goi_E/`, `goi_F/` | Scores of the second detector and of SSCD |
+| `xem_nhan/` | Answers of the two viewers (`nguoi_1`, `nguoi_2`) and the result of the label check |
 | `so_lieu_*.json` | Further numbers used in the paper |
 
 Each run folder holds `metrics.json` (settings, seed, plan hash, training loss) and `du_doan.npz` or `du_doan.npy` (predictions).
@@ -176,6 +211,9 @@ python -B tham_do_goi_H.py           # exploratory checks of the last group
 python -B kiem_gop_y_v9.py           # results by certainty of the link
 python -B kiem_gop_y_v12.py          # overlap by evidence, six classes of dataset A
 python -B kiem_gop_y_v13.py          # deletion against gain in the same unit, control images, SSCD check of the folders
+python -B kiem_gop_y_v14.py          # labels of another study, folders of B by type of copy, gain by SSCD similarity (reads two small files online)
+python -B phan_tich_xem_nhan.py      # label check
+python -B kiem_gop_y_v15.py          # gain without wrong labels, without single kinds of produce, with links of at least 0.92
 cd ../..
 python -B kiem_goi.py sau            # prints the largest difference between stored and new numbers (expected: 0.0)
 python -B 4_hinh/ve_hinh.py          # draws the charts of this README
@@ -188,10 +226,13 @@ Each analysis script overwrites its own JSON file in `3_ket_qua/`.
 | Overlap by evidence (Table 2) | `so_lieu_kiem_gop_y_v12.json` | `kiem_gop_y_v12.py` |
 | First experiment (Table 3) | `notebook_4/ket_qua_goi1.json` | `dg37_goi1_phan_tich.py`, called in notebook 4 |
 | Second experiment (Table 4) | `goi_cd/ket_qua_goi_cd.json`, `goi_G/ket_qua_goi_G.json` | `phan_tich_goi_cd.py`, `phan_tich_goi_G.py` |
-| Certainty of the relatives (Table 5) | `so_lieu_kiem_gop_y_v9.json` | `kiem_gop_y_v9.py` |
-| Supplied folders, longer training (Table 6) | `goi_H/ket_qua_goi_H.json` | `phan_tich_goi_H.py` |
-| Deletion against gain (Table 7) | `so_lieu_kiem_gop_y_v13.json` | `kiem_gop_y_v13.py` |
-| Detectors (Table 8) | `goi_E/*.json`, `goi_F/ket_qua_goi_F.json` | `phan_tich_goi_E.py`, `phan_tich_goi_F.py` |
+| Label check (Section 3.3) | `xem_nhan/ket_qua_xem_nhan.json` | `phan_tich_xem_nhan.py` |
+| Exploratory rows of Table 4, single kinds of produce (Section 3.3) | `so_lieu_kiem_gop_y_v15.json` | `kiem_gop_y_v15.py` |
+| Certainty of the relatives (Section 3.3) | `so_lieu_kiem_gop_y_v9.json` | `kiem_gop_y_v9.py` |
+| Supplied folders, longer training (Table 5) | `goi_H/ket_qua_goi_H.json` | `phan_tich_goi_H.py` |
+| Deletion against gain (Table 6) | `so_lieu_kiem_gop_y_v13.json` | `kiem_gop_y_v13.py` |
+| Folders of B by type of copy (Sections 3.4, 3.5), gain by SSCD similarity (Section 3.3), check against published labels (Section 3.7) | `so_lieu_kiem_gop_y_v14.json` | `kiem_gop_y_v14.py` |
+| Detectors (Table 7) | `goi_E/*.json`, `goi_F/ket_qua_goi_F.json` | `phan_tich_goi_E.py`, `phan_tich_goi_F.py` |
 
 ## Train again
 
@@ -257,27 +298,35 @@ Rows of `anh.csv` are numbered from 0. The number is the image index (`vt`) used
 | `xoa` | deletion from the test set | `ket_qua` | results |
 | `ke_hoach` | plan | `tham_do` | exploratory |
 | `tung_cap` | value of each split | `t_hieu_chinh` | corrected *t* interval |
+| `xem_nhan`, `nguoi_xem` | label check, viewer | `luon_sai` | misclassified by all models |
+| `trang_thai` | freshness | `KhongChac`, `chua_ro` | not sure, unclear |
 
 Values such as `[1.72, 1.35, 2.18]` are estimate, lower and upper limit of the 95% interval, in percentage points.
 
 ## Limits you should know
 
-- Relatives were inferred. Neither detector is a gold standard. SSCD still found matches for 27% (first experiment) and 11% (second experiment) of the related images in training sets meant to be clean.
+- Relatives were inferred. Neither detector is a gold standard. On 161 pairs of screenshots of dataset A that another study labelled by eye ([doi:10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)), 41 of the 42 links of the second detector at 0.80 show the same picture, and it misses 18 of 59 such pairs. The pairs were chosen by similarity and cover one dataset only. SSCD still found matches for 27% (first experiment) and 11% (second experiment) of the related images in training sets meant to be clean.
 - By SSCD, 60% of the control images of the first experiment also have a match in training. Without them the gain is 0.56 points, and the cautious interval then includes zero.
-- Labels come from folder names and were not checked by eye.
+- Labels come from folder names. Only 123 were checked by eye, by two viewers, one of them an author. When the labels judged wrong were corrected for scoring, the gain with 24 classes fell from 1.72 to 1.42 points. Other wrong labels may remain.
+- Okra contributes about a third of the gain with 24 classes. Without it the gain is 1.15 points.
 - The three datasets share many images. No independently collected test set was used.
-- The value for dataset B rests on a single split.
+- The value for dataset B rests on a single split. There 64% of the scored images have an identical file in training; on the random splits identical files were removed first.
+- With 24 classes only 22 are scored, because all images of bitter gourd belong to clusters that are too large.
 - No published model was run again, so nothing here says how far a published score is inflated.
 
 ## Analysis plans
 
-Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`ma_ke_hoach`), and the analysis scripts refuse results with another hash. The plans were **not** registered publicly, and later plans were written when earlier results were known. The plans are unchanged and therefore also contain working notes in Vietnamese.
+Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`ma_ke_hoach`), and the analysis scripts refuse results with another hash. Except for the last one, the plans were **not** published before the runs, and later plans were written when earlier results were known. The plan of the vision transformer runs (`KE_HOACH_GOI_V.md`) was published here before any of their results were known. The plans are unchanged and therefore also contain working notes in Vietnamese.
 
 One error was corrected after results had been seen. In the SSCD check, negative scores had been stored as unsigned integers, so 520 pairs were counted among the links of at least 0.80. The share of confirmed links changed from 86.4% to 88.8%. No split, training run or gain was affected. The earlier output is kept as `3_ket_qua/goi_F/ket_qua_goi_F_truoc_khi_sua.json`.
 
+**Exploratory analyses, added after results had been seen:** the comparison of deletion and gain in the same unit; the results without control images that have a match; the SSCD check of the supplied folders and their results by type of copy; the check against labels from another study; the results by SSCD similarity and by certainty of the link; the results for the six classes of dataset A; the detector thresholds below 0.92 and the gain with links of at least 0.92; the shares of errors removed in the first experiment; the comparison of networks across training sets; the check of links against labels; all calculations with other weights; and the results without single kinds of produce, without images that are always misclassified and with corrected labels. The label check had its own plan, written before the viewing but after all training results were known.
+
+**Review of 300 image pairs by eye.** A viewer had to judge at least 18 of 20 known pairs correctly for the answers to count. Three rounds, two by one of the authors and a later one by a second person, reached 13, 12 and 12. The answers are therefore not used.
+
 In the notebooks and `nb*.py`, a few on-screen messages were shortened after the runs. The training code is unchanged.
 
-**Not included:** the photographs, a small case study on a merged collection from an earlier project, and the answers of the review by eye.
+**Not included:** the photographs, a small case study on a merged collection from an earlier project, and the answers of the review of image pairs. In the answers of the label check, names were replaced by `nguoi_1` and `nguoi_2`, and the time of day was removed.
 
 ## Licence and citation
 
