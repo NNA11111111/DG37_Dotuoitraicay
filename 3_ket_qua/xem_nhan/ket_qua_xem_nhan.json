@@ -1,0 +1,171 @@
+{
+ "nguoi": {
+  "nguoi_1": {
+   "dung_tuoi_hong_tren_40_doi_chung": 39,
+   "dung_loai_qua_tren_40_doi_chung": 34,
+   "dat": true,
+   "da_thay_nhan": false,
+   "giay_trung_vi": 5.1,
+   "khong_chac_tuoi_hong": 1
+  },
+  "nguoi_2": {
+   "dung_tuoi_hong_tren_40_doi_chung": 36,
+   "dung_loai_qua_tren_40_doi_chung": 33,
+   "dat": true,
+   "da_thay_nhan": false,
+   "giay_trung_vi": 5.1,
+   "khong_chac_tuoi_hong": 3
+  }
+ },
+ "so_nguoi_dat": 2,
+ "dong_thuan_tuoi_hong": {
+  "ti_le_%": 87.0,
+  "kappa": 0.749
+ },
+ "nhan": {
+  "luon_sai": {
+   "so_anh": 83,
+   "sai_tuoi_hong": 16,
+   "sai_loai_qua": 3,
+   "nhan_sai": 19,
+   "nhan_dung": 46,
+   "chua_ro": 18
+  },
+  "doi_chung": {
+   "so_anh": 40,
+   "sai_tuoi_hong": 0,
+   "sai_loai_qua": 1,
+   "nhan_sai": 1,
+   "nhan_dung": 29,
+   "chua_ro": 10
+  }
+ },
+ "cac_anh_nhan_sai": [
+  {
+   "ma": "N032",
+   "nhom": "luon_sai",
+   "nhan_goc": "Tomato/Rotten",
+   "nguoi_xem": "Tomato/Fresh"
+  },
+  {
+   "ma": "N045",
+   "nhom": "luon_sai",
+   "nhan_goc": "Orange/Rotten",
+   "nguoi_xem": "Orange/Fresh"
+  },
+  {
+   "ma": "N047",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Potato/Fresh"
+  },
+  {
+   "ma": "N048",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "Okra/Fresh"
+  },
+  {
+   "ma": "N053",
+   "nhom": "luon_sai",
+   "nhan_goc": "Cucumber/Rotten",
+   "nguoi_xem": "Cucumber/Fresh"
+  },
+  {
+   "ma": "N056",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Potato/Fresh"
+  },
+  {
+   "ma": "N059",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Potato/Fresh"
+  },
+  {
+   "ma": "N063",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "Okra/Fresh"
+  },
+  {
+   "ma": "N065",
+   "nhom": "luon_sai",
+   "nhan_goc": "Orange/Rotten",
+   "nguoi_xem": "Orange/Fresh"
+  },
+  {
+   "ma": "N070",
+   "nhom": "luon_sai",
+   "nhan_goc": "BellPepper/Rotten",
+   "nguoi_xem": "Cucumber/Rotten"
+  },
+  {
+   "ma": "N074",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Mango/Rotten"
+  },
+  {
+   "ma": "N078",
+   "nhom": "luon_sai",
+   "nhan_goc": "Cucumber/Rotten",
+   "nguoi_xem": "Cucumber/Fresh"
+  },
+  {
+   "ma": "N079",
+   "nhom": "doi_chung",
+   "nhan_goc": "Tomato/Rotten",
+   "nguoi_xem": "BellPepper/Rotten"
+  },
+  {
+   "ma": "N080",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "Okra/Fresh"
+  },
+  {
+   "ma": "N081",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "Okra/Fresh"
+  },
+  {
+   "ma": "N091",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Potato/Fresh"
+  },
+  {
+   "ma": "N093",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "BellPepper/Rotten"
+  },
+  {
+   "ma": "N096",
+   "nhom": "luon_sai",
+   "nhan_goc": "Potato/Rotten",
+   "nguoi_xem": "Potato/Fresh"
+  },
+  {
+   "ma": "N108",
+   "nhom": "luon_sai",
+   "nhan_goc": "Okra/Rotten",
+   "nguoi_xem": "Okra/Fresh"
+  },
+  {
+   "ma": "N110",
+   "nhom": "luon_sai",
+   "nhan_goc": "Orange/Rotten",
+   "nguoi_xem": "Orange/Fresh"
+  }
+ ],
+ "muc_tang_24_lop": {
+  "trong_bai": 1.723,
+  "bo_anh_nhan_sai": 1.567,
+  "sua_nhan_roi_cham_lai": 1.424,
+  "bo_moi_luot_cua_83_anh": 1.155
+ }
+}

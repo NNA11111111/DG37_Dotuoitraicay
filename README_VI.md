@@ -29,12 +29,24 @@ Nhiều bộ ảnh rau quả công khai dùng lại ảnh của nhau. Vì vậy 
 | Phép đo | Mức tăng Macro-F1 (điểm) | Khoảng 95% |
 |---|---|---|
 | Thí nghiệm đầu, 2 lớp (**so sánh được lên kế hoạch đầu tiên**) | 0,64 | 0,39 đến 0,89 |
-| Thí nghiệm thứ hai, 24 lớp | 1,72 | 1,35 đến 2,18 |
+| Thí nghiệm thứ hai, 24 lớp (**số đo chính**, chọn vì thiết kế tốt hơn, sau khi đã biết cả hai kết quả) | 1,72 | 1,35 đến 2,18 |
 | ResNet18, 24 lớp, 45 epoch, có tập kiểm định | 2,53 | 2,03 đến 3,09 |
 | Thư mục có sẵn của bộ A (một cách chia) | 1,19 | 0,75 đến 1,70 |
 | Thư mục có sẵn của bộ B (một cách chia) | 5,63 | 4,81 đến 6,55 |
 
 **Đừng so thẳng các dòng với nhau**, vì số lớp, loại ảnh và tỉ lệ ảnh bị dính khác nhau.
+
+Con số 1,72 thay đổi ra sao khi đổi từng thứ một (phân tích thăm dò):
+
+| Cách tính | Mức tăng (điểm) | Khoảng 95% |
+|---|---|---|
+| Bỏ các ảnh có nhãn sai | 1,57 | 1,22 đến 1,98 |
+| Sửa nhãn sai lúc chấm, không học lại | 1,42 | 1,04 đến 1,87 |
+| Bỏ mọi lượt mà cả bốn mạng đều đoán sai | 1,20 | 0,95 đến 1,48 |
+| Bỏ ảnh đậu bắp | 1,15 | 0,88 đến 1,45 |
+| Chỉ giữ liên kết theo tên hoặc điểm từ 0,92 | 1,89 | 1,41 đến 2,50 |
+
+Hai người đã xem 123 ảnh mà không thấy nhãn: 83 ảnh cả bốn mạng đều đoán sai và 40 ảnh đối chứng. Trong 83 ảnh có 19 ảnh sai nhãn, 46 ảnh đúng, 18 ảnh chưa rõ. Đây **không phải** tỉ lệ nhãn sai của cả bộ dữ liệu.
 
 ![So cách xóa ảnh với mức tăng thật](4_hinh/deletion.png)
 
@@ -52,12 +64,13 @@ Các ảnh có họ hàng với nhau được gom thành *cụm*. Cụm có ản
 | Thư mục, tệp | Nội dung |
 |---|---|
 | `1_du_lieu/` | Kế hoạch viết trước mỗi bước, cách chia, cụm ảnh, danh sách ảnh đem chấm |
-| `2_kaggle/*.ipynb` | Bảy notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm) |
+| `2_kaggle/*.ipynb` | Tám notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm), 11 (dựng trang xem nhãn; kết quả của nó có ảnh nên hãy để riêng tư) |
 | `2_kaggle/ma_nguon/` | Mã nguồn của notebook và mã phân tích |
 | `3_ket_qua/notebook_1/` | Mã băm của cả 69.555 tệp |
 | `3_ket_qua/notebook_3/anh.csv` | **Bảng chính:** mỗi dòng là một trong 33.981 ảnh khác nhau |
 | `3_ket_qua/notebook_4/`, `goi_cd/`, `goi_G/`, `goi_H/` | Dự đoán, cấu hình và kết quả của từng lượt chạy |
 | `3_ket_qua/goi_E/`, `goi_F/` | Điểm giống nhau theo máy dò thứ hai và theo SSCD |
+| `3_ket_qua/xem_nhan/` | Câu trả lời của hai người xem nhãn (đã ẩn tên) và kết quả |
 | `3_ket_qua/so_lieu_*.json` | Các số khác dùng trong bài |
 | `4_hinh/` | Bốn biểu đồ ở trên và mã vẽ. Không có ảnh chụp |
 | `kiem_goi.py`, `SHA256SUMS.txt` | Kiểm tệp có nguyên vẹn không, và so số tính lại với số đã lưu |
@@ -79,6 +92,8 @@ python -B phan_tich_goi_H.py         # thư mục có sẵn và 45 epoch (vài p
 python -B kiem_gop_y_v12.py          # tỉ lệ ảnh test có họ hàng
 python -B kiem_gop_y_v13.py          # xóa ảnh so với mức tăng, cùng đơn vị
 python -B kiem_gop_y_v14.py          # so với nhãn của nhóm khác, tách bộ B theo loại bản sao (đọc hai tệp nhỏ trên mạng)
+python -B phan_tich_xem_nhan.py      # kết quả xem nhãn
+python -B kiem_gop_y_v15.py          # mức tăng khi bỏ nhãn sai, bỏ từng loại quả, ngưỡng 0,92
 cd ../..
 python -B kiem_goi.py sau            # so số mới với số đã lưu, phải ra 0.0
 ```
@@ -99,7 +114,8 @@ python -B kiem_goi.py sau            # so số mới với số đã lưu, phả
 
 - Quan hệ họ hàng là do máy suy ra, chưa có chuẩn vàng. Trên 161 cặp ảnh của bộ A đã được một nghiên cứu khác gắn nhãn bằng mắt ([doi:10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)), 41 trong 42 cặp mà máy dò thứ hai nối đúng là cùng một ảnh, nhưng nó bỏ sót 18 trong 59 cặp như vậy. Tập train "sạch" vẫn còn sót ảnh giống: 27% ở thí nghiệm đầu và 11% ở thí nghiệm thứ hai, theo SSCD.
 - Theo SSCD, 60% ảnh đối chứng của thí nghiệm đầu cũng có ảnh giống trong train. Bỏ chúng đi thì mức tăng còn 0,56 điểm, và khoảng thận trọng khi đó chứa 0.
-- Nhãn lấy từ tên thư mục, chưa kiểm bằng mắt.
+- Nhãn lấy từ tên thư mục. Mới có 123 ảnh được hai người xem lại, một trong hai người là tác giả. Có thể còn nhãn sai khác.
+- Phần soát 300 cặp ảnh bằng mắt không đạt mức kiểm tra ở cả ba lượt (13, 12 và 12 trên 20 cặp biết trước, cần 18), nên không dùng.
 - Chưa có bộ ảnh test độc lập. Chưa chạy lại mô hình của bài báo nào khác.
 - Kế hoạch viết trước từng bước nhưng không đăng ký công khai. Kế hoạch sau được viết khi đã biết kết quả trước.
 
