@@ -1,0 +1,108 @@
+{
+ "cau_hinh": {
+  "giao_thuc": "goi_V",
+  "ma_goi": "bd1ea6036a60c50c",
+  "ma_chia": "5758812ea28d52e7",
+  "ma_ke_hoach": "d36dc904028169f3",
+  "ma_nguon": "4c73ac4e39544bfe",
+  "che_do": "day_du",
+  "cap": 0,
+  "train": 2,
+  "cau_hinh": "vit_24_tc",
+  "mang": "DeiT-S/16",
+  "so_lop": 24,
+  "tang_cuong": true,
+  "seed": 3000,
+  "epochs": 15,
+  "batch": 32,
+  "head_lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "trong_so": "deit_small_patch16_224-cd65a155",
+  "chon_epoch_theo": "epoch cuoi",
+  "ma_nguon_cd": "7778beb2a1ae73e8",
+  "kieu": "toan_mang"
+ },
+ "so_anh_train": 22635,
+ "lich_su": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6785530739176054,
+   "giay": 68.32
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1485423936416225,
+   "giay": 71.54
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.11192533384760879,
+   "giay": 71.16
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07292260974086039,
+   "giay": 70.81
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.06077988449511266,
+   "giay": 70.61
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.045492663593094215,
+   "giay": 70.52
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03541326369042688,
+   "giay": 70.29
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.025205184366888945,
+   "giay": 70.11
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.020823781001059614,
+   "giay": 70.17
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.011296062330444417,
+   "giay": 70.12
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.009086051049389428,
+   "giay": 70.13
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.005765841016185871,
+   "giay": 70.13
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.005005973207521365,
+   "giay": 70.12
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.0029884077155987684,
+   "giay": 70.15
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.0031018863220417083,
+   "giay": 70.24
+  }
+ ],
+ "ti_le_dung_test": 0.98604,
+ "giay_ca_luot": 1063.6,
+ "torch": "2.11.0+cu130",
+ "thiet_bi": "Tesla T4"
+}

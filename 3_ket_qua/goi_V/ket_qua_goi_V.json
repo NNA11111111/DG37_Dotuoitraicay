@@ -1,0 +1,450 @@
+{
+ "ghi_chu": "Theo kế hoạch gói V. Điểm % Macro-F1, [ước lượng, cận dưới, cận trên 95%]. Mọi mạng tính trên đúng các cách chia này.",
+ "cach_chia": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "so_lop_tinh_f1": 22,
+ "ti_le_test_train": 0.3015,
+ "KET_LUAN": "vision transformer cũng được nâng điểm",
+ "DeiT-S/16": {
+  "diem_co_va_khong_co": [
+   97.313,
+   95.808
+  ],
+  "diem_o_anh_lien_quan": [
+   99.717,
+   96.676
+  ],
+  "muc_tang": {
+   "chenh": [
+    1.5056,
+    1.0701,
+    2.0241
+   ],
+   "p": 0.0002,
+   "t_hieu_chinh": [
+    1.5056,
+    1.1967,
+    1.8145
+   ],
+   "tung_cap": [
+    1.626,
+    1.393,
+    1.367,
+    1.423,
+    1.719
+   ]
+  },
+  "muc_tang_o_anh_lien_quan": [
+   3.0412,
+   2.0858,
+   4.3405
+  ],
+  "gop_ve_tuoi_hong": {
+   "diem": [
+    98.909,
+    98.186
+   ],
+   "muc_tang": [
+    0.7229,
+    0.464,
+    1.0241
+   ]
+  },
+  "doi_chung_train1_tru_train2": [
+   0.6125,
+   -0.7037,
+   2.2148
+  ],
+  "chi_cung_ten": [
+   0.6379,
+   0.3297,
+   1.0382
+  ],
+  "phan_tram_loi_mat_di": {
+   "mat_di": [
+    95.4887,
+    89.1892,
+    100.0
+   ],
+   "loi_khi_da_thay": 0.097,
+   "loi_khi_chua_thay": 2.147
+  },
+  "diem_thuong_ghep": {
+   "moi_anh_test": 98.242,
+   "xoa_anh_co_lien_quan": 92.52,
+   "sach": 95.808,
+   "chenh_lech_tong": 2.434,
+   "giam_khi_xoa": 5.722
+  }
+ },
+ "ResNet18": {
+  "diem_co_va_khong_co": [
+   96.508,
+   94.641
+  ],
+  "diem_o_anh_lien_quan": [
+   99.027,
+   95.734
+  ],
+  "muc_tang": {
+   "chenh": [
+    1.8664,
+    1.3574,
+    2.4603
+   ],
+   "p": 0.0002,
+   "t_hieu_chinh": [
+    1.8664,
+    1.3913,
+    2.3416
+   ],
+   "tung_cap": [
+    2.263,
+    1.834,
+    1.86,
+    1.611,
+    1.765
+   ]
+  },
+  "muc_tang_o_anh_lien_quan": [
+   3.2927,
+   2.2699,
+   4.4641
+  ],
+  "gop_ve_tuoi_hong": {
+   "diem": [
+    98.68,
+    97.816
+   ],
+   "muc_tang": [
+    0.8637,
+    0.5308,
+    1.2336
+   ]
+  },
+  "doi_chung_train1_tru_train2": [
+   -0.5404,
+   -2.1225,
+   0.9036
+  ],
+  "chi_cung_ten": [
+   0.7699,
+   0.4356,
+   1.1664
+  ],
+  "phan_tram_loi_mat_di": {
+   "mat_di": [
+    86.0963,
+    75.6405,
+    94.3399
+   ],
+   "loi_khi_da_thay": 0.42,
+   "loi_khi_chua_thay": 3.019
+  },
+  "diem_thuong_ghep": {
+   "moi_anh_test": 97.733,
+   "xoa_anh_co_lien_quan": 91.621,
+   "sach": 94.641,
+   "chenh_lech_tong": 3.091,
+   "giam_khi_xoa": 6.111
+  }
+ },
+ "ConvNeXt-Tiny": {
+  "diem_co_va_khong_co": [
+   97.639,
+   96.442
+  ],
+  "diem_o_anh_lien_quan": [
+   99.501,
+   97.309
+  ],
+  "muc_tang": {
+   "chenh": [
+    1.1973,
+    0.7943,
+    1.6943
+   ],
+   "p": 0.0002,
+   "t_hieu_chinh": [
+    1.1973,
+    0.8531,
+    1.5414
+   ],
+   "tung_cap": [
+    1.293,
+    1.456,
+    1.03,
+    1.08,
+    1.128
+   ]
+  },
+  "muc_tang_o_anh_lien_quan": [
+   2.1917,
+   1.4673,
+   3.1659
+  ],
+  "gop_ve_tuoi_hong": {
+   "diem": [
+    98.968,
+    98.32
+   ],
+   "muc_tang": [
+    0.6482,
+    0.3768,
+    0.9615
+   ]
+  },
+  "doi_chung_train1_tru_train2": [
+   -0.2265,
+   -2.2005,
+   1.2426
+  ],
+  "chi_cung_ten": [
+   0.4662,
+   0.2003,
+   0.8208
+  ],
+  "phan_tram_loi_mat_di": {
+   "mat_di": [
+    90.991,
+    79.6296,
+    98.5719
+   ],
+   "loi_khi_da_thay": 0.161,
+   "loi_khi_chua_thay": 1.792
+  },
+  "diem_thuong_ghep": {
+   "moi_anh_test": 98.465,
+   "xoa_anh_co_lien_quan": 94.181,
+   "sach": 96.442,
+   "chenh_lech_tong": 2.023,
+   "giam_khi_xoa": 4.284
+  }
+ },
+ "MobileNetV2": {
+  "diem_co_va_khong_co": [
+   96.471,
+   94.476
+  ],
+  "diem_o_anh_lien_quan": [
+   98.831,
+   95.15
+  ],
+  "muc_tang": {
+   "chenh": [
+    1.9953,
+    1.4648,
+    2.6281
+   ],
+   "p": 0.0002,
+   "t_hieu_chinh": [
+    1.9953,
+    1.3897,
+    2.6009
+   ],
+   "tung_cap": [
+    1.968,
+    2.268,
+    1.613,
+    1.791,
+    2.336
+   ]
+  },
+  "muc_tang_o_anh_lien_quan": [
+   3.6815,
+   2.6,
+   5.0141
+  ],
+  "gop_ve_tuoi_hong": {
+   "diem": [
+    98.629,
+    97.75
+   ],
+   "muc_tang": [
+    0.8787,
+    0.5741,
+    1.2296
+   ]
+  },
+  "doi_chung_train1_tru_train2": [
+   0.1278,
+   -1.1084,
+   1.4405
+  ],
+  "chi_cung_ten": [
+   0.9177,
+   0.5371,
+   1.3674
+  ],
+  "phan_tram_loi_mat_di": {
+   "mat_di": [
+    82.8431,
+    74.5452,
+    90.0
+   ],
+   "loi_khi_da_thay": 0.565,
+   "loi_khi_chua_thay": 3.294
+  },
+  "diem_thuong_ghep": {
+   "moi_anh_test": 97.768,
+   "xoa_anh_co_lien_quan": 91.829,
+   "sach": 94.476,
+   "chenh_lech_tong": 3.292,
+   "giam_khi_xoa": 5.939
+  }
+ },
+ "hieu_muc_tang_[tb,t_duoi,t_tren]": {
+  "DeiT-S/16 tru ResNet18": {
+   "t": [
+    -0.3608,
+    -0.8308,
+    0.1092
+   ],
+   "tung_cach_chia": [
+    -0.637,
+    -0.441,
+    -0.492,
+    -0.188,
+    -0.046
+   ]
+  },
+  "DeiT-S/16 tru ConvNeXt-Tiny": {
+   "t": [
+    0.3083,
+    -0.153,
+    0.7697
+   ],
+   "tung_cach_chia": [
+    0.333,
+    -0.063,
+    0.338,
+    0.343,
+    0.591
+   ]
+  },
+  "DeiT-S/16 tru MobileNetV2": {
+   "t": [
+    -0.4897,
+    -0.9921,
+    0.0127
+   ],
+   "tung_cach_chia": [
+    -0.342,
+    -0.875,
+    -0.245,
+    -0.369,
+    -0.617
+   ]
+  }
+ },
+ "thu_hang": {
+  "DeiT-S/16 tru ResNet18": {
+   "co_ho_hang": [
+    0.806,
+    5
+   ],
+   "khong_co": [
+    1.166,
+    5
+   ]
+  },
+  "DeiT-S/16 tru ConvNeXt-Tiny": {
+   "co_ho_hang": [
+    -0.326,
+    0
+   ],
+   "khong_co": [
+    -0.634,
+    0
+   ]
+  },
+  "DeiT-S/16 tru MobileNetV2": {
+   "co_ho_hang": [
+    0.842,
+    5
+   ],
+   "khong_co": [
+    1.332,
+    5
+   ]
+  }
+ },
+ "luot": [
+  {
+   "cap": 0,
+   "train": 1,
+   "phut": 19.118333333333332,
+   "loss": 0.002817485515239725,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 0,
+   "train": 2,
+   "phut": 17.726666666666667,
+   "loss": 0.0031018863220417083,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 1,
+   "train": 1,
+   "phut": 17.675,
+   "loss": 0.0024594123062569987,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 1,
+   "train": 2,
+   "phut": 19.08,
+   "loss": 0.0021701241718235084,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 2,
+   "train": 1,
+   "phut": 17.618333333333332,
+   "loss": 0.0037131369363313936,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 2,
+   "train": 2,
+   "phut": 19.075,
+   "loss": 0.0029237849580990094,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 3,
+   "train": 1,
+   "phut": 17.745,
+   "loss": 0.002331835728111875,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 3,
+   "train": 2,
+   "phut": 19.198333333333334,
+   "loss": 0.003474564177347096,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 4,
+   "train": 1,
+   "phut": 17.696666666666665,
+   "loss": 0.001791725908667472,
+   "may": "Tesla T4"
+  },
+  {
+   "cap": 4,
+   "train": 2,
+   "phut": 18.948333333333334,
+   "loss": 0.0024261011388863694,
+   "may": "Tesla T4"
+  }
+ ],
+ "TB_ResNet18_ConvNeXt_cung_cach_chia": 1.532
+}

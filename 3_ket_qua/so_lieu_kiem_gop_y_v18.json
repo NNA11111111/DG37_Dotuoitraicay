@@ -1,0 +1,693 @@
+{
+ "ghi_chu": "Thăm dò, viết sau khi thấy mọi kết quả. [ước lượng, cận dưới, cận trên 95%], điểm phần trăm.",
+ "muop_dang": {
+  "anh": 684,
+  "Fresh": {
+   "anh": 327,
+   "anh_goc_theo_ten": 8,
+   "ban_moi_anh_goc": [
+    40,
+    41
+   ],
+   "cum": 8,
+   "moi_cum_dung_mot_anh_goc": true,
+   "cum_nho_nhat_%": 12.232
+  },
+  "Rotten": {
+   "anh": 357,
+   "anh_goc_theo_ten": 17,
+   "ban_moi_anh_goc": [
+    21,
+    21
+   ],
+   "cum": 17,
+   "moi_cum_dung_mot_anh_goc": true,
+   "cum_nho_nhat_%": 5.882
+  },
+  "anh_goc": 25
+ },
+ "nhan": {
+  "nhan_sua_theo_hai_nguoi_xem": 20,
+  "goc": 1.723,
+  "sua_anh_da_xem": 1.424,
+  "anh_1_den_3_mang_sai_chua_xem": 588,
+  "ti_le_nhu_nhom_da_xem_19_tren_83": [
+   0.906,
+   0.666,
+   1.1
+  ],
+  "ca_anh_chua_ro_37_tren_83": [
+   0.421,
+   0.261,
+   0.638
+  ]
+ },
+ "dc_sach": {
+  "r18": {
+   "doi_chung_khop_SSCD_%": 23.914,
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    1253.8,
+    765.5
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 96.068,
+    "sau_khi_xoa": 89.959,
+    "giam": [
+     6.109,
+     5.201,
+     7.673
+    ],
+    "muc_tang": {
+     "uoc": [
+      2.107,
+      1.63,
+      2.666
+     ],
+     "t": [
+      2.1071,
+      1.5035,
+      2.7107
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      4.002,
+      3.013,
+      5.578
+     ],
+     "t": [
+      4.0017,
+      2.5685,
+      5.4348
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 2.899
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 96.844,
+    "sau_khi_xoa": 91.422,
+    "giam": [
+     5.422,
+     4.715,
+     6.174
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.755,
+      1.393,
+      2.13
+     ],
+     "t": [
+      1.7548,
+      1.4226,
+      2.0871
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.667,
+      2.873,
+      4.485
+     ],
+     "t": [
+      3.6668,
+      2.6683,
+      4.6654
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.09
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 97.002,
+   "dung_o_anh_doi_chung": 91.422
+  },
+  "cnx": {
+   "doi_chung_khop_SSCD_%": 23.914,
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    1253.8,
+    765.5
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 97.286,
+    "sau_khi_xoa": 92.864,
+    "giam": [
+     4.422,
+     3.598,
+     6.011
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.335,
+      0.938,
+      1.826
+     ],
+     "t": [
+      1.3354,
+      0.7098,
+      1.961
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.087,
+      2.136,
+      4.709
+     ],
+     "t": [
+      3.0869,
+      1.4878,
+      4.6859
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.312
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 97.797,
+    "sau_khi_xoa": 93.836,
+    "giam": [
+     3.961,
+     3.352,
+     4.614
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.127,
+      0.828,
+      1.465
+     ],
+     "t": [
+      1.1266,
+      0.7455,
+      1.5076
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      2.834,
+      2.127,
+      3.556
+     ],
+     "t": [
+      2.8343,
+      1.9308,
+      3.7379
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.516
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 98.149,
+   "dung_o_anh_doi_chung": 93.836
+  },
+  "mbv2": {
+   "doi_chung_khop_SSCD_%": 23.914,
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    1253.8,
+    765.5
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 96.057,
+    "sau_khi_xoa": 90.265,
+    "giam": [
+     5.792,
+     4.928,
+     7.379
+    ],
+    "muc_tang": {
+     "uoc": [
+      2.146,
+      1.675,
+      2.702
+     ],
+     "t": [
+      2.1456,
+      1.5582,
+      2.7329
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.647,
+      2.61,
+      5.319
+     ],
+     "t": [
+      3.6468,
+      1.9295,
+      5.3641
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 2.7
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 96.839,
+    "sau_khi_xoa": 91.717,
+    "giam": [
+     5.122,
+     4.412,
+     5.875
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.839,
+      1.457,
+      2.241
+     ],
+     "t": [
+      1.8385,
+      1.4375,
+      2.2395
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.284,
+      2.461,
+      4.119
+     ],
+     "t": [
+      3.2837,
+      2.2385,
+      4.329
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 2.786
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 96.714,
+   "dung_o_anh_doi_chung": 91.717
+  },
+  "vit": {
+   "doi_chung_khop_SSCD_%": 24.189,
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    1238.8,
+    766.6
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 96.778,
+    "sau_khi_xoa": 91.11,
+    "giam": [
+     5.668,
+     4.522,
+     7.576
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.504,
+      1.077,
+      2.015
+     ],
+     "t": [
+      1.5041,
+      1.1922,
+      1.8159
+     ],
+     "so_cap_duong": 5
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      4.164,
+      2.869,
+      6.142
+     ],
+     "t": [
+      4.1636,
+      2.4039,
+      5.9233
+     ],
+     "so_cap_duong": 5
+    },
+    "ti_so": 3.768
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 97.432,
+    "sau_khi_xoa": 92.779,
+    "giam": [
+     4.653,
+     3.954,
+     5.384
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.342,
+      0.984,
+      1.744
+     ],
+     "t": [
+      1.3424,
+      1.0623,
+      1.6224
+     ],
+     "so_cap_duong": 5
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.311,
+      2.522,
+      4.119
+     ],
+     "t": [
+      3.3107,
+      2.7139,
+      3.9076
+     ],
+     "so_cap_duong": 5
+    },
+    "ti_so": 3.466
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 97.843,
+   "dung_o_anh_doi_chung": 92.779
+  }
+ },
+ "chac": {
+  "r18": {
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    706.2,
+    202.8
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 99.46,
+    "sau_khi_xoa": 95.144,
+    "giam": [
+     4.316,
+     2.998,
+     6.02
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.215,
+      0.793,
+      1.699
+     ],
+     "t": [
+      1.2146,
+      0.8326,
+      1.5966
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.102,
+      1.701,
+      4.863
+     ],
+     "t": [
+      3.1017,
+      1.0813,
+      5.1222
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.554
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 98.989,
+    "sau_khi_xoa": 94.214,
+    "giam": [
+     4.775,
+     3.401,
+     6.253
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.555,
+      1.039,
+      2.136
+     ],
+     "t": [
+      1.555,
+      1.0569,
+      2.0531
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.22,
+      1.712,
+      4.783
+     ],
+     "t": [
+      3.2201,
+      1.4399,
+      5.0003
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.071
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 98.05,
+   "dung_o_anh_doi_chung": 94.214
+  },
+  "cnx": {
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    706.2,
+    202.8
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 99.645,
+    "sau_khi_xoa": 96.568,
+    "giam": [
+     3.077,
+     2.024,
+     4.473
+    ],
+    "muc_tang": {
+     "uoc": [
+      0.671,
+      0.354,
+      1.058
+     ],
+     "t": [
+      0.6715,
+      0.3619,
+      0.9811
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      2.406,
+      1.297,
+      3.827
+     ],
+     "t": [
+      2.4059,
+      1.1242,
+      3.6876
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 4.583
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 99.367,
+    "sau_khi_xoa": 96.031,
+    "giam": [
+     3.337,
+     2.23,
+     4.577
+    ],
+    "muc_tang": {
+     "uoc": [
+      0.869,
+      0.479,
+      1.325
+     ],
+     "t": [
+      0.8693,
+      0.4607,
+      1.2779
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      2.467,
+      1.274,
+      3.758
+     ],
+     "t": [
+      2.4673,
+      1.0652,
+      3.8694
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.838
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 98.967,
+   "dung_o_anh_doi_chung": 96.031
+  },
+  "mbv2": {
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    706.2,
+    202.8
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 99.394,
+    "sau_khi_xoa": 94.312,
+    "giam": [
+     5.082,
+     3.72,
+     6.879
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.292,
+      0.853,
+      1.799
+     ],
+     "t": [
+      1.2921,
+      0.8976,
+      1.6865
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.79,
+      2.291,
+      5.658
+     ],
+     "t": [
+      3.7897,
+      2.0758,
+      5.5036
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.933
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 98.819,
+    "sau_khi_xoa": 93.3,
+    "giam": [
+     5.52,
+     4.017,
+     7.123
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.721,
+      1.173,
+      2.342
+     ],
+     "t": [
+      1.721,
+      1.1914,
+      2.2506
+     ],
+     "so_cap_duong": 10
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      3.799,
+      2.17,
+      5.514
+     ],
+     "t": [
+      3.7986,
+      1.9406,
+      5.6566
+     ],
+     "so_cap_duong": 10
+    },
+    "ti_so": 3.207
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 97.824,
+   "dung_o_anh_doi_chung": 93.3
+  },
+  "vit": {
+   "anh_lien_quan_va_doi_chung_moi_cap": [
+    702.2,
+    202.8
+   ],
+   "macro_f1": {
+    "truoc_khi_xoa": 99.621,
+    "sau_khi_xoa": 96.145,
+    "giam": [
+     3.476,
+     2.207,
+     5.135
+    ],
+    "muc_tang": {
+     "uoc": [
+      0.963,
+      0.513,
+      1.488
+     ],
+     "t": [
+      0.9632,
+      0.5533,
+      1.373
+     ],
+     "so_cap_duong": 5
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      2.513,
+      1.128,
+      4.266
+     ],
+     "t": [
+      2.5133,
+      1.4607,
+      3.5658
+     ],
+     "so_cap_duong": 5
+    },
+    "ti_so": 3.609
+   },
+   "do_chinh_xac": {
+    "truoc_khi_xoa": 99.304,
+    "sau_khi_xoa": 95.659,
+    "giam": [
+     3.645,
+     2.368,
+     5.051
+    ],
+    "muc_tang": {
+     "uoc": [
+      1.266,
+      0.694,
+      1.911
+     ],
+     "t": [
+      1.2663,
+      0.6874,
+      1.8453
+     ],
+     "so_cap_duong": 5
+    },
+    "giam_tru_tang": {
+     "uoc": [
+      2.379,
+      0.926,
+      3.873
+     ],
+     "t": [
+      2.3791,
+      1.6294,
+      3.1289
+     ],
+     "so_cap_duong": 5
+    },
+    "ti_so": 2.879
+   },
+   "dung_o_anh_lien_quan_khi_chua_thay": 98.491,
+   "dung_o_anh_doi_chung": 95.659
+  }
+ }
+}
