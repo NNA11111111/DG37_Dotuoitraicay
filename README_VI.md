@@ -49,11 +49,11 @@ Con số 1,72 thay đổi ra sao khi đổi từng thứ một (phân tích thă
 | Bỏ ảnh đậu bắp | 1,15 | 0,88 đến 1,45 |
 | Chỉ giữ liên kết theo tên hoặc điểm từ 0,92 | 1,89 | 1,41 đến 2,50 |
 
-Hai người đã xem 123 ảnh mà không thấy nhãn: 83 ảnh cả bốn mạng đều đoán sai và 40 ảnh đối chứng. Trong 83 ảnh có 19 ảnh sai nhãn, 46 ảnh đúng, 18 ảnh chưa rõ. Đây **không phải** tỉ lệ nhãn sai của cả bộ dữ liệu.
+Hai người đã xem 123 ảnh mà không thấy nhãn: 83 ảnh cả bốn mạng đều đoán sai và 40 ảnh đối chứng. Trong 83 ảnh có 19 ảnh sai nhãn, 46 ảnh đúng, 18 ảnh chưa rõ. Đây **không phải** tỉ lệ nhãn sai của cả bộ dữ liệu. Còn 588 ảnh mà một đến ba mạng đoán sai thì chưa ai xem. Nếu chúng sai nhãn với tỉ lệ như 83 ảnh trên thì mức tăng chỉ còn khoảng 0,9 điểm, và khoảng 0,4 nếu tính cả ảnh chưa rõ là sai. Hai số này là ước tính, không phải số đo.
 
 ![So cách xóa ảnh với mức tăng thật](4_hinh/deletion.png)
 
-- **Chia ngẫu nhiên, xóa hết ảnh có họ hàng:** độ chính xác giảm bằng 2,3 đến 2,9 lần mức tăng, ở cả bốn mạng và mọi cách chia, vì ảnh còn lại khó hơn.
+- **Chia ngẫu nhiên, xóa hết ảnh có họ hàng:** độ chính xác giảm bằng 2,3 đến 2,9 lần mức tăng, ở cả bốn mạng và mọi cách chia, vì ảnh còn lại khó hơn. Chỉ tính bản sao chứng minh được bằng tên tệp (sáu lớp của bộ A) thì là 2,9 đến 3,8 lần. Bỏ những ảnh đối chứng mà SSCD thấy có ảnh giống trong train thì là 2,8 đến 3,5 lần.
 - **Thư mục có sẵn của bộ B, chỉ xóa tệp giống hệt:** độ chính xác không giảm, dù ảnh họ hàng đã nâng nó lên 4,79 điểm. Ảnh còn lại vẫn có phiên bản khác trong train, và dễ hơn ảnh bị xóa.
 - **Một nghiên cứu khác về ảnh da** ([doi:10.3390/app162311866](https://doi.org/10.3390/app162311866)): tính từ số họ công bố thì xóa ảnh làm điểm giảm 2,6, còn mức tăng là 11,6.
 
@@ -103,6 +103,7 @@ python -B kiem_gop_y_v15.py          # mức tăng khi bỏ nhãn sai, bỏ từ
 python -B phan_tich_goi_V.py         # vision transformer (khoảng một phút)
 python -B kiem_gop_y_v16.py          # từng loại quả, vì sao xóa ảnh làm điểm giảm nhiều, nguồn ảnh, 45 so với 15 epoch
 python -B kiem_gop_y_v17.py          # xóa ảnh so với mức tăng, trên cùng cặp mô hình (vài phút)
+python -B kiem_gop_y_v18.py          # như trên với bản sao chắc chắn, nhãn chưa xem, lớp mướp đắng (vài phút)
 cd ../..
 python -B kiem_goi.py sau            # so số mới với số đã lưu, phải ra 0.0
 ```

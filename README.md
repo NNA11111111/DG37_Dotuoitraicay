@@ -90,7 +90,7 @@ For accuracy, the error of the shortcut can be written down. Let *w* be the weig
 
 > drop − gain = *w* (*d* − *r*) − Δᵣ
 
-- **Random splits, all related images deleted:** the drop in accuracy is 2.3 to 2.9 times the gain, for all four networks and in every split, because the images that remain are harder.
+- **Random splits, all related images deleted:** the drop in accuracy is 2.3 to 2.9 times the gain, for all four networks and in every split, because the images that remain are harder. The factor is 2.9 to 3.8 on the six classes of dataset A with only relatives proven by file name counted as related, and 2.8 to 3.5 without the control images that have an SSCD match in training.
 - **Supplied folders of B, only identical files deleted:** accuracy does not fall, although relatives raised it by 4.79 points. The images that remain still have other versions in training, and they are easier than the deleted ones.
 - **A published study of skin lesions** ([doi:10.3390/app162311866](https://doi.org/10.3390/app162311866)): from its numbers we compute a drop of 2.6 points against a gain of 11.6.
 
@@ -228,6 +228,7 @@ python -B kiem_gop_y_v15.py          # gain without wrong labels, without single
 python -B phan_tich_goi_V.py         # vision transformer, about 1 min
 python -B kiem_gop_y_v16.py          # kinds of produce, what drives the drop after deletion, sources of the images, 45 against 15 epochs
 python -B kiem_gop_y_v17.py          # deletion against gain from the same pairs of models, several minutes
+python -B kiem_gop_y_v18.py          # the same with proven copies and without doubtful control images, unchecked labels, bitter gourd, several minutes
 cd ../..
 python -B kiem_goi.py sau            # prints the largest difference between stored and new numbers (expected: 0.0)
 python -B 4_hinh/ve_hinh.py          # draws the charts of this README
@@ -247,6 +248,7 @@ Each analysis script overwrites its own JSON file in `3_ket_qua/`.
 | Certainty of the relatives (Section 3.2) | `so_lieu_kiem_gop_y_v9.json` | `kiem_gop_y_v9.py` |
 | Supplied folders, longer training (Table 5) | `goi_H/ket_qua_goi_H.json` | `phan_tich_goi_H.py` |
 | Deletion against gain from the same pairs of models (Table 6, Figure 4), share of errors removed, images missed by one to four models (Section 3.2) | `so_lieu_kiem_gop_y_v17.json` | `kiem_gop_y_v17.py` |
+| Bitter gourd (Section 2.3), gain if unchecked labels were wrong as well (Section 3.2), deletion with proven copies and without control images that have an SSCD match (Section 3.5) | `so_lieu_kiem_gop_y_v18.json` | `kiem_gop_y_v18.py` |
 | Deletion with ordinary models (Section 3.5) | `so_lieu_kiem_gop_y_v13.json` | `kiem_gop_y_v13.py` |
 | Gain by SSCD similarity (Section 3.2), folders of B by type of copy (not in the paper), check against published labels (Section 3.7) | `so_lieu_kiem_gop_y_v14.json` | `kiem_gop_y_v14.py` |
 | Detectors (Table 7) | `goi_E/*.json`, `goi_F/ket_qua_goi_F.json` | `phan_tich_goi_E.py`, `phan_tich_goi_F.py` |
@@ -324,12 +326,12 @@ Values such as `[1.72, 1.35, 2.18]` are estimate, lower and upper limit of the 9
 
 - Relatives were inferred. Neither detector is a gold standard. On 161 pairs of screenshots of dataset A that another study labelled by eye ([doi:10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)), 41 of the 42 links of the second detector at 0.80 show the same picture, and it misses 18 of 59 such pairs. The pairs were chosen by similarity and cover one dataset only. SSCD still found matches for 27% (hash experiment) and 11% (main experiment) of the related images in training sets meant to be clean.
 - By SSCD, 60% of the control images of the hash experiment also have a match in training. Without them the gain is 0.56 points, and the cautious interval then includes zero.
-- Labels come from folder names. Only 123 were checked by eye, by two viewers, one of them an author. When the labels judged wrong were corrected for scoring, the gain with 24 classes fell from 1.72 to 1.42 points. Other wrong labels may remain.
+- Labels come from folder names. Only 123 were checked by eye, by two viewers, one of them an author. When the labels judged wrong were corrected for scoring, the gain with 24 classes fell from 1.72 to 1.42 points. Another 588 images, missed by one to three models, were not checked. If wrong labels were as frequent among them as among the 83 checked images that all models missed, the gain would be about 0.9 points, and about 0.4 if the unclear images were counted as wrong as well. These two values are estimates, not measurements.
 - Okra contributes about a third of the gain with 24 classes. Without it the gain is 1.15 points. It is a small and hard kind, and none of its scored images has a relative proven by a file name.
 - The vision transformer is small, was pretrained on ImageNet-1K only and covers five splits. No large network and no network pretrained on more data was trained in full.
 - The three datasets share many images. No independently collected test set was used.
 - The value for dataset B rests on a single split. There 64% of the scored images have an identical file in training; on the random splits identical files were removed first.
-- With 24 classes only 22 are scored, because all images of bitter gourd belong to clusters that are too large.
+- With 24 classes only 22 are scored, because all images of bitter gourd belong to clusters that are too large: by file name, its 684 images are versions of only 25 photographs.
 - No published model was run again, so nothing here says how far a published score is inflated.
 
 ## Analysis plans
@@ -340,7 +342,7 @@ Each step had a written plan. Its hash is stored in the `metrics.json` of every 
 
 One error was corrected after results had been seen. In the SSCD check, negative scores had been stored as unsigned integers, so 520 pairs were counted among the links of at least 0.80. The share of confirmed links changed from 86.4% to 88.8%. No split, training run or gain was affected. The earlier output is kept as `3_ket_qua/goi_F/ket_qua_goi_F_truoc_khi_sua.json`.
 
-**Exploratory analyses, added after results had been seen:** all comparisons of deletion and gain (except one: for the supplied folders of B, the comparison over all test files in accuracy was fixed in `KE_HOACH_GOI_H.md` before the runs); the results without control images that have a match; the SSCD check of the supplied folders and their results by type of copy; the check against labels from another study; the results by SSCD similarity and by certainty of the link; the results for the six classes of dataset A; the detector thresholds below 0.92 and the gain with links of at least 0.92; the shares of errors removed in the hash experiment and over all scored images; the comparison of networks across training sets; the check of links against labels; all calculations with other weights; the results by source of the images and by kind of produce; the comparison of scores after 45 and 15 epochs with the last epoch; and the results without single kinds of produce, without images that are always misclassified and with corrected labels. The label check had its own plan, written before the viewing but after all training results were known.
+**Exploratory analyses, added after results had been seen:** all comparisons of deletion and gain, also with proven copies only and without control images that have a match (except one: for the supplied folders of B, the comparison over all test files in accuracy was fixed in `KE_HOACH_GOI_H.md` before the runs); the results without control images that have a match; the SSCD check of the supplied folders and their results by type of copy; the check against labels from another study; the results by SSCD similarity and by certainty of the link; the results for the six classes of dataset A; the detector thresholds below 0.92 and the gain with links of at least 0.92; the shares of errors removed in the hash experiment and over all scored images; the comparison of networks across training sets; the check of links against labels; all calculations with other weights; the results by source of the images and by kind of produce; the comparison of scores after 45 and 15 epochs with the last epoch; and the results without single kinds of produce, without images that are always misclassified and with corrected labels, including the estimate for the unchecked labels. The label check had its own plan, written before the viewing but after all training results were known.
 
 **Review of 300 image pairs by eye.** A viewer had to judge at least 18 of 20 known pairs correctly for the answers to count. Three rounds, two by one of the authors and a later one by a second person, reached 13, 12 and 12. The answers are therefore not used.
 
