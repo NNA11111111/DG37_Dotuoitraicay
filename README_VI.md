@@ -64,7 +64,7 @@ Các ảnh có họ hàng với nhau được gom thành *cụm*. Cụm có ản
 | Thư mục, tệp | Nội dung |
 |---|---|
 | `1_du_lieu/` | Kế hoạch viết trước mỗi bước, cách chia, cụm ảnh, danh sách ảnh đem chấm |
-| `2_kaggle/*.ipynb` | Tám notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm), 11 (dựng trang xem nhãn; kết quả của nó có ảnh nên hãy để riêng tư) |
+| `2_kaggle/*.ipynb` | Chín notebook chạy trên Kaggle: 3 (mã băm, cụm, cách chia), 4 (hai thí nghiệm đầu), 6 (máy dò thứ hai), 7 (thí nghiệm 24 lớp), 8 (kiểm bằng SSCD), 9 và 10 (các lượt chạy thêm), 11 (dựng trang xem nhãn; kết quả của nó có ảnh nên hãy để riêng tư), 12 (một vision transformer, **chưa có kết quả**; kế hoạch `1_du_lieu/KE_HOACH_GOI_V.md` được đăng trước khi biết kết quả) |
 | `2_kaggle/ma_nguon/` | Mã nguồn của notebook và mã phân tích |
 | `3_ket_qua/notebook_1/` | Mã băm của cả 69.555 tệp |
 | `3_ket_qua/notebook_3/anh.csv` | **Bảng chính:** mỗi dòng là một trong 33.981 ảnh khác nhau |

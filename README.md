@@ -98,6 +98,7 @@ Deleting all related images lowers the score by 1.3 to 2.5 times the gain, becau
 | Second experiment | `goi_cd`; "Thí nghiệm 3" | 80 | 2 and 24 classes, 10 new splits, ResNet18 and ConvNeXt-Tiny, clusters from the second detector |
 | Runs added later, first group | `goi_G` | 100 | Ordinary splits, MobileNetV2, second seed |
 | Runs added later, last group | `goi_H` | 80 | Supplied folders of A and B; 45 epochs |
+| Vision transformer | `goi_V` | up to 20 | **Planned, no results yet.** DeiT-S/16 trained in full with 24 classes on the training sets of the second experiment |
 
 ## Folder guide
 
@@ -125,6 +126,7 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `KE_HOACH_GOI_CD.md` | Plan of the second experiment |
 | `KE_HOACH_GOI_F.md` | Plan of the check with SSCD |
 | `KE_HOACH_GOI_G.md`, `KE_HOACH_GOI_H.md` | Plans of the runs added later |
+| `KE_HOACH_GOI_V.md` | Plan of the vision transformer runs, published before any of their results were known |
 | `KE_HOACH_SOAT_CAP.md` | Plan of a review of image pairs by eye. The review failed its own test and is not used (see [Analysis plans](#analysis-plans)) |
 | `KE_HOACH_XEM_NHAN.md` | Plan of the label check of 123 images, written after all training results were known |
 | `xem_nhan_danh_sach.csv`, `xem_nhan_khoa.csv` | Label check: list of the images, and key with group and label |
@@ -145,6 +147,7 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `dg37-9-goi-g.ipynb` | Runs added later, first group (100 runs) | GPU |
 | `dg37-10-goi-h.ipynb` | Runs added later, last group (80 runs) | GPU |
 | `dg37-11-xem-nhan.ipynb` | Builds the page for the label check. Keep its output private, because it contains photographs | CPU |
+| `dg37-12-goi-v.ipynb` | Vision transformer (up to 20 runs). Stops by the clock, not by the scores | GPU |
 
 `2_kaggle/ma_nguon/` holds the source:
 
@@ -156,8 +159,9 @@ Folder and file names are in Vietnamese without accents, because the analysis co
 | `dg37_goi_cd_chia.py`, `dg37_goi_cd.py` | Splits and training of the second experiment |
 | `dg37_goi_F_du_lieu.py`, `dg37_goi_F.py` | Pair list and similarity with SSCD |
 | `dg37_goi_G.py`, `dg37_goi_H_chia.py`, `dg37_goi_H.py` | The runs added later |
+| `dg37_goi_V.py`, `phan_tich_goi_V.py` | Vision transformer: training with the functions of the second experiment, and the planned analysis, written before the runs |
 | `chon_xem_nhan.py`, `trang_xem_nhan.html`, `phan_tich_xem_nhan.py` | Label check: choice of the images, viewing page without photographs, planned analysis |
-| `nb3.py` … `nb11.py` | Cells of the notebooks as plain Python |
+| `nb3.py` … `nb12.py` | Cells of the notebooks as plain Python |
 | `dg37_goi1_phan_tich.py`, `phan_tich_goi_*.py` | Planned analyses, with bootstrap intervals |
 | `kiem_goi_G.py`, `kiem_goi_H.py` | The same mean values, computed independently with scikit-learn |
 | `tham_do_*.py`, `kiem_gop_y_v*.py` | Exploratory analyses, made after results were known |
@@ -312,7 +316,7 @@ Values such as `[1.72, 1.35, 2.18]` are estimate, lower and upper limit of the 9
 
 ## Analysis plans
 
-Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`ma_ke_hoach`), and the analysis scripts refuse results with another hash. The plans were **not** registered publicly, and later plans were written when earlier results were known. The plans are unchanged and therefore also contain working notes in Vietnamese.
+Each step had a written plan. Its hash is stored in the `metrics.json` of every run (`ma_ke_hoach`), and the analysis scripts refuse results with another hash. Except for the last one, the plans were **not** published before the runs, and later plans were written when earlier results were known. The plan of the vision transformer runs (`KE_HOACH_GOI_V.md`) was published here before any of their results were known. The plans are unchanged and therefore also contain working notes in Vietnamese.
 
 One error was corrected after results had been seen. In the SSCD check, negative scores had been stored as unsigned integers, so 520 pairs were counted among the links of at least 0.80. The share of confirmed links changed from 86.4% to 88.8%. No split, training run or gain was affected. The earlier output is kept as `3_ket_qua/goi_F/ket_qua_goi_F_truoc_khi_sua.json`.
 
